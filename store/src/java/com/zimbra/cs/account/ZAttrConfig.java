@@ -23087,7 +23087,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraGlobalVersion, or null if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4190)
     public String getGlobalVersion() {
@@ -23100,7 +23100,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraGlobalVersion new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4190)
     public void setGlobalVersion(String zimbraGlobalVersion) throws com.zimbra.common.service.ServiceException {
@@ -23116,7 +23116,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4190)
     public Map<String,Object> setGlobalVersion(String zimbraGlobalVersion, Map<String,Object> attrs) {
@@ -23130,7 +23130,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4190)
     public void unsetGlobalVersion() throws com.zimbra.common.service.ServiceException {
@@ -23145,7 +23145,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4190)
     public Map<String,Object> unsetGlobalVersion(Map<String,Object> attrs) {
@@ -31076,7 +31076,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMFAIdpDbCleanupIntervalDays, or 7 if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public int getMFAIdpDbCleanupIntervalDays() {
@@ -31090,7 +31090,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMFAIdpDbCleanupIntervalDays new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public void setMFAIdpDbCleanupIntervalDays(int zimbraMFAIdpDbCleanupIntervalDays) throws com.zimbra.common.service.ServiceException {
@@ -31107,7 +31107,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public Map<String,Object> setMFAIdpDbCleanupIntervalDays(int zimbraMFAIdpDbCleanupIntervalDays, Map<String,Object> attrs) {
@@ -31122,7 +31122,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public void unsetMFAIdpDbCleanupIntervalDays() throws com.zimbra.common.service.ServiceException {
@@ -31138,7 +31138,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public Map<String,Object> unsetMFAIdpDbCleanupIntervalDays(Map<String,Object> attrs) {
@@ -37373,7 +37373,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMfaIdpAuthFailCount, or 10 if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4180)
     public int getMfaIdpAuthFailCount() {
@@ -37387,7 +37387,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMfaIdpAuthFailCount new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4180)
     public void setMfaIdpAuthFailCount(int zimbraMfaIdpAuthFailCount) throws com.zimbra.common.service.ServiceException {
@@ -37404,7 +37404,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4180)
     public Map<String,Object> setMfaIdpAuthFailCount(int zimbraMfaIdpAuthFailCount, Map<String,Object> attrs) {
@@ -37419,7 +37419,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4180)
     public void unsetMfaIdpAuthFailCount() throws com.zimbra.common.service.ServiceException {
@@ -37435,7 +37435,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4180)
     public Map<String,Object> unsetMfaIdpAuthFailCount(Map<String,Object> attrs) {
@@ -37450,7 +37450,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMfaIdpHardReauthInDays, or 60 if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4178)
     public int getMfaIdpHardReauthInDays() {
@@ -37464,7 +37464,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMfaIdpHardReauthInDays new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4178)
     public void setMfaIdpHardReauthInDays(int zimbraMfaIdpHardReauthInDays) throws com.zimbra.common.service.ServiceException {
@@ -37481,7 +37481,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4178)
     public Map<String,Object> setMfaIdpHardReauthInDays(int zimbraMfaIdpHardReauthInDays, Map<String,Object> attrs) {
@@ -37496,7 +37496,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4178)
     public void unsetMfaIdpHardReauthInDays() throws com.zimbra.common.service.ServiceException {
@@ -37512,7 +37512,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4178)
     public Map<String,Object> unsetMfaIdpHardReauthInDays(Map<String,Object> attrs) {
@@ -37527,7 +37527,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMfaIdpSuppressionCacheSize, or 5 if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4181)
     public int getMfaIdpSuppressionCacheSize() {
@@ -37541,7 +37541,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMfaIdpSuppressionCacheSize new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4181)
     public void setMfaIdpSuppressionCacheSize(int zimbraMfaIdpSuppressionCacheSize) throws com.zimbra.common.service.ServiceException {
@@ -37558,7 +37558,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4181)
     public Map<String,Object> setMfaIdpSuppressionCacheSize(int zimbraMfaIdpSuppressionCacheSize, Map<String,Object> attrs) {
@@ -37573,7 +37573,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4181)
     public void unsetMfaIdpSuppressionCacheSize() throws com.zimbra.common.service.ServiceException {
@@ -37589,7 +37589,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4181)
     public Map<String,Object> unsetMfaIdpSuppressionCacheSize(Map<String,Object> attrs) {
@@ -37604,7 +37604,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMfaWebhookSecret, or null if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4186)
     public String getMfaWebhookSecret() {
@@ -37618,7 +37618,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMfaWebhookSecret new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4186)
     public void setMfaWebhookSecret(String zimbraMfaWebhookSecret) throws com.zimbra.common.service.ServiceException {
@@ -37635,7 +37635,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4186)
     public Map<String,Object> setMfaWebhookSecret(String zimbraMfaWebhookSecret, Map<String,Object> attrs) {
@@ -37650,7 +37650,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4186)
     public void unsetMfaWebhookSecret() throws com.zimbra.common.service.ServiceException {
@@ -37666,7 +37666,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4186)
     public Map<String,Object> unsetMfaWebhookSecret(Map<String,Object> attrs) {
@@ -37681,7 +37681,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMfaWebhookSecretKey, or "Authorization" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4187)
     public String getMfaWebhookSecretKey() {
@@ -37695,7 +37695,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMfaWebhookSecretKey new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4187)
     public void setMfaWebhookSecretKey(String zimbraMfaWebhookSecretKey) throws com.zimbra.common.service.ServiceException {
@@ -37712,7 +37712,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4187)
     public Map<String,Object> setMfaWebhookSecretKey(String zimbraMfaWebhookSecretKey, Map<String,Object> attrs) {
@@ -37727,7 +37727,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4187)
     public void unsetMfaWebhookSecretKey() throws com.zimbra.common.service.ServiceException {
@@ -37743,7 +37743,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4187)
     public Map<String,Object> unsetMfaWebhookSecretKey(Map<String,Object> attrs) {
@@ -38234,7 +38234,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMobileAppFCMDeviceDetails, or null if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4172)
     public String getMobileAppFCMDeviceDetails() {
@@ -38250,7 +38250,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMobileAppFCMDeviceDetails new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4172)
     public void setMobileAppFCMDeviceDetails(String zimbraMobileAppFCMDeviceDetails) throws com.zimbra.common.service.ServiceException {
@@ -38269,7 +38269,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4172)
     public Map<String,Object> setMobileAppFCMDeviceDetails(String zimbraMobileAppFCMDeviceDetails, Map<String,Object> attrs) {
@@ -38286,7 +38286,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4172)
     public void unsetMobileAppFCMDeviceDetails() throws com.zimbra.common.service.ServiceException {
@@ -38304,7 +38304,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4172)
     public Map<String,Object> unsetMobileAppFCMDeviceDetails(Map<String,Object> attrs) {
@@ -38321,7 +38321,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMobileAppFCMServerDetails, or null if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4171)
     public String getMobileAppFCMServerDetails() {
@@ -38337,7 +38337,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMobileAppFCMServerDetails new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4171)
     public void setMobileAppFCMServerDetails(String zimbraMobileAppFCMServerDetails) throws com.zimbra.common.service.ServiceException {
@@ -38356,7 +38356,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4171)
     public Map<String,Object> setMobileAppFCMServerDetails(String zimbraMobileAppFCMServerDetails, Map<String,Object> attrs) {
@@ -38373,7 +38373,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4171)
     public void unsetMobileAppFCMServerDetails() throws com.zimbra.common.service.ServiceException {
@@ -38391,7 +38391,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4171)
     public Map<String,Object> unsetMobileAppFCMServerDetails(Map<String,Object> attrs) {
@@ -39966,7 +39966,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraMobilePushNotificationEnabled, or false if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4183)
     public boolean isMobilePushNotificationEnabled() {
@@ -39980,7 +39980,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraMobilePushNotificationEnabled new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4183)
     public void setMobilePushNotificationEnabled(boolean zimbraMobilePushNotificationEnabled) throws com.zimbra.common.service.ServiceException {
@@ -39997,7 +39997,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4183)
     public Map<String,Object> setMobilePushNotificationEnabled(boolean zimbraMobilePushNotificationEnabled, Map<String,Object> attrs) {
@@ -40012,7 +40012,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4183)
     public void unsetMobilePushNotificationEnabled() throws com.zimbra.common.service.ServiceException {
@@ -40028,7 +40028,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4183)
     public Map<String,Object> unsetMobilePushNotificationEnabled(Map<String,Object> attrs) {
@@ -55029,7 +55029,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraNativeMobileAppLocalDataRetentionDays, or 30 if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4185)
     public int getNativeMobileAppLocalDataRetentionDays() {
@@ -55042,7 +55042,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraNativeMobileAppLocalDataRetentionDays new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4185)
     public void setNativeMobileAppLocalDataRetentionDays(int zimbraNativeMobileAppLocalDataRetentionDays) throws com.zimbra.common.service.ServiceException {
@@ -55058,7 +55058,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4185)
     public Map<String,Object> setNativeMobileAppLocalDataRetentionDays(int zimbraNativeMobileAppLocalDataRetentionDays, Map<String,Object> attrs) {
@@ -55072,7 +55072,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4185)
     public void unsetNativeMobileAppLocalDataRetentionDays() throws com.zimbra.common.service.ServiceException {
@@ -55087,7 +55087,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4185)
     public Map<String,Object> unsetNativeMobileAppLocalDataRetentionDays(Map<String,Object> attrs) {
@@ -55101,7 +55101,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraNativeMobileAppMaxLocalDataSize, or 10240 if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4182)
     public int getNativeMobileAppMaxLocalDataSize() {
@@ -55114,7 +55114,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraNativeMobileAppMaxLocalDataSize new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4182)
     public void setNativeMobileAppMaxLocalDataSize(int zimbraNativeMobileAppMaxLocalDataSize) throws com.zimbra.common.service.ServiceException {
@@ -55130,7 +55130,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4182)
     public Map<String,Object> setNativeMobileAppMaxLocalDataSize(int zimbraNativeMobileAppMaxLocalDataSize, Map<String,Object> attrs) {
@@ -55144,7 +55144,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4182)
     public void unsetNativeMobileAppMaxLocalDataSize() throws com.zimbra.common.service.ServiceException {
@@ -55159,7 +55159,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4182)
     public Map<String,Object> unsetNativeMobileAppMaxLocalDataSize(Map<String,Object> attrs) {
@@ -55175,7 +55175,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraNativeMobileAppMinVersionSupported, or "{\"iOS\":{\"minVersion\":\"1.0.0\"},\"android\":{\"minVersion\":\"1.0.0\"}}" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4184)
     public String getNativeMobileAppMinVersionSupported() {
@@ -55190,7 +55190,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraNativeMobileAppMinVersionSupported new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4184)
     public void setNativeMobileAppMinVersionSupported(String zimbraNativeMobileAppMinVersionSupported) throws com.zimbra.common.service.ServiceException {
@@ -55208,7 +55208,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4184)
     public Map<String,Object> setNativeMobileAppMinVersionSupported(String zimbraNativeMobileAppMinVersionSupported, Map<String,Object> attrs) {
@@ -55224,7 +55224,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4184)
     public void unsetNativeMobileAppMinVersionSupported() throws com.zimbra.common.service.ServiceException {
@@ -55241,7 +55241,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4184)
     public Map<String,Object> unsetNativeMobileAppMinVersionSupported(Map<String,Object> attrs) {
@@ -56678,7 +56678,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraOAuthAccessTokenLifetime in millseconds, or 3600000 (1h)  if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public long getOAuthAccessTokenLifetime() {
@@ -56694,7 +56694,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraOAuthAccessTokenLifetime, or "1h" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public String getOAuthAccessTokenLifetimeAsString() {
@@ -56711,7 +56711,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraOAuthAccessTokenLifetime new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public void setOAuthAccessTokenLifetime(String zimbraOAuthAccessTokenLifetime) throws com.zimbra.common.service.ServiceException {
@@ -56731,7 +56731,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public Map<String,Object> setOAuthAccessTokenLifetime(String zimbraOAuthAccessTokenLifetime, Map<String,Object> attrs) {
@@ -56749,7 +56749,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public void unsetOAuthAccessTokenLifetime() throws com.zimbra.common.service.ServiceException {
@@ -56768,7 +56768,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public Map<String,Object> unsetOAuthAccessTokenLifetime(Map<String,Object> attrs) {
@@ -57220,7 +57220,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraOAuthPersistentSessionEnabled, or false if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4175)
     public boolean isOAuthPersistentSessionEnabled() {
@@ -57233,7 +57233,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraOAuthPersistentSessionEnabled new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4175)
     public void setOAuthPersistentSessionEnabled(boolean zimbraOAuthPersistentSessionEnabled) throws com.zimbra.common.service.ServiceException {
@@ -57249,7 +57249,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4175)
     public Map<String,Object> setOAuthPersistentSessionEnabled(boolean zimbraOAuthPersistentSessionEnabled, Map<String,Object> attrs) {
@@ -57263,7 +57263,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4175)
     public void unsetOAuthPersistentSessionEnabled() throws com.zimbra.common.service.ServiceException {
@@ -57278,7 +57278,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4175)
     public Map<String,Object> unsetOAuthPersistentSessionEnabled(Map<String,Object> attrs) {
@@ -57301,7 +57301,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraOAuthRefreshTokenLifetime in millseconds, or 2592000000 (30d)  if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public long getOAuthRefreshTokenLifetime() {
@@ -57318,7 +57318,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraOAuthRefreshTokenLifetime, or "30d" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public String getOAuthRefreshTokenLifetimeAsString() {
@@ -57336,7 +57336,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraOAuthRefreshTokenLifetime new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public void setOAuthRefreshTokenLifetime(String zimbraOAuthRefreshTokenLifetime) throws com.zimbra.common.service.ServiceException {
@@ -57357,7 +57357,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public Map<String,Object> setOAuthRefreshTokenLifetime(String zimbraOAuthRefreshTokenLifetime, Map<String,Object> attrs) {
@@ -57376,7 +57376,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public void unsetOAuthRefreshTokenLifetime() throws com.zimbra.common.service.ServiceException {
@@ -57396,7 +57396,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public Map<String,Object> unsetOAuthRefreshTokenLifetime(Map<String,Object> attrs) {
@@ -59700,7 +59700,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraPushNotificationDisclosureLevel, or ZAttrProvisioning.PushNotificationDisclosureLevel.FULL_PREVIEW if unset and/or has invalid value
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public ZAttrProvisioning.PushNotificationDisclosureLevel getPushNotificationDisclosureLevel() {
@@ -59716,7 +59716,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraPushNotificationDisclosureLevel, or "FULL_PREVIEW" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public String getPushNotificationDisclosureLevelAsString() {
@@ -59733,7 +59733,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraPushNotificationDisclosureLevel new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public void setPushNotificationDisclosureLevel(ZAttrProvisioning.PushNotificationDisclosureLevel zimbraPushNotificationDisclosureLevel) throws com.zimbra.common.service.ServiceException {
@@ -59753,7 +59753,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public Map<String,Object> setPushNotificationDisclosureLevel(ZAttrProvisioning.PushNotificationDisclosureLevel zimbraPushNotificationDisclosureLevel, Map<String,Object> attrs) {
@@ -59772,7 +59772,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraPushNotificationDisclosureLevel new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public void setPushNotificationDisclosureLevelAsString(String zimbraPushNotificationDisclosureLevel) throws com.zimbra.common.service.ServiceException {
@@ -59792,7 +59792,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public Map<String,Object> setPushNotificationDisclosureLevelAsString(String zimbraPushNotificationDisclosureLevel, Map<String,Object> attrs) {
@@ -59810,7 +59810,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public void unsetPushNotificationDisclosureLevel() throws com.zimbra.common.service.ServiceException {
@@ -59829,7 +59829,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public Map<String,Object> unsetPushNotificationDisclosureLevel(Map<String,Object> attrs) {
@@ -59846,7 +59846,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraPushNotificationPayloadMode, or ZAttrProvisioning.PushNotificationPayloadMode.CONFIGURABLE if unset and/or has invalid value
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public ZAttrProvisioning.PushNotificationPayloadMode getPushNotificationPayloadMode() {
@@ -59861,7 +59861,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraPushNotificationPayloadMode, or "CONFIGURABLE" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public String getPushNotificationPayloadModeAsString() {
@@ -59877,7 +59877,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraPushNotificationPayloadMode new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public void setPushNotificationPayloadMode(ZAttrProvisioning.PushNotificationPayloadMode zimbraPushNotificationPayloadMode) throws com.zimbra.common.service.ServiceException {
@@ -59896,7 +59896,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public Map<String,Object> setPushNotificationPayloadMode(ZAttrProvisioning.PushNotificationPayloadMode zimbraPushNotificationPayloadMode, Map<String,Object> attrs) {
@@ -59914,7 +59914,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraPushNotificationPayloadMode new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public void setPushNotificationPayloadModeAsString(String zimbraPushNotificationPayloadMode) throws com.zimbra.common.service.ServiceException {
@@ -59933,7 +59933,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public Map<String,Object> setPushNotificationPayloadModeAsString(String zimbraPushNotificationPayloadMode, Map<String,Object> attrs) {
@@ -59950,7 +59950,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public void unsetPushNotificationPayloadMode() throws com.zimbra.common.service.ServiceException {
@@ -59968,7 +59968,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public Map<String,Object> unsetPushNotificationPayloadMode(Map<String,Object> attrs) {
@@ -66794,7 +66794,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraReverseProxyModernCSP, or ZAttrProvisioning.ReverseProxyModernCSP.enforce if unset and/or has invalid value
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public ZAttrProvisioning.ReverseProxyModernCSP getReverseProxyModernCSP() {
@@ -66810,7 +66810,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraReverseProxyModernCSP, or "enforce" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public String getReverseProxyModernCSPAsString() {
@@ -66827,7 +66827,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraReverseProxyModernCSP new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public void setReverseProxyModernCSP(ZAttrProvisioning.ReverseProxyModernCSP zimbraReverseProxyModernCSP) throws com.zimbra.common.service.ServiceException {
@@ -66847,7 +66847,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public Map<String,Object> setReverseProxyModernCSP(ZAttrProvisioning.ReverseProxyModernCSP zimbraReverseProxyModernCSP, Map<String,Object> attrs) {
@@ -66866,7 +66866,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraReverseProxyModernCSP new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public void setReverseProxyModernCSPAsString(String zimbraReverseProxyModernCSP) throws com.zimbra.common.service.ServiceException {
@@ -66886,7 +66886,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public Map<String,Object> setReverseProxyModernCSPAsString(String zimbraReverseProxyModernCSP, Map<String,Object> attrs) {
@@ -66904,7 +66904,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public void unsetReverseProxyModernCSP() throws com.zimbra.common.service.ServiceException {
@@ -66923,7 +66923,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public Map<String,Object> unsetReverseProxyModernCSP(Map<String,Object> attrs) {
@@ -66942,7 +66942,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraReverseProxyModernCSPPolicy, or "manifest-src 'self' blob:; connect-src 'self'; default-src 'self'; script-src 'self' 'nonce-{{nonce}}'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; object-src 'none'; frame-ancestors 'none'; form-action 'self'; frame-src 'self'; base-uri 'self';" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4189)
     public String getReverseProxyModernCSPPolicy() {
@@ -66960,7 +66960,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraReverseProxyModernCSPPolicy new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4189)
     public void setReverseProxyModernCSPPolicy(String zimbraReverseProxyModernCSPPolicy) throws com.zimbra.common.service.ServiceException {
@@ -66981,7 +66981,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4189)
     public Map<String,Object> setReverseProxyModernCSPPolicy(String zimbraReverseProxyModernCSPPolicy, Map<String,Object> attrs) {
@@ -67000,7 +67000,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4189)
     public void unsetReverseProxyModernCSPPolicy() throws com.zimbra.common.service.ServiceException {
@@ -67020,7 +67020,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4189)
     public Map<String,Object> unsetReverseProxyModernCSPPolicy(Map<String,Object> attrs) {
@@ -75760,7 +75760,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraSamlSpSigningAlgorithm, or ZAttrProvisioning.SamlSpSigningAlgorithm.SHA256 if unset and/or has invalid value
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public ZAttrProvisioning.SamlSpSigningAlgorithm getSamlSpSigningAlgorithm() {
@@ -75776,7 +75776,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @return zimbraSamlSpSigningAlgorithm, or "SHA256" if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public String getSamlSpSigningAlgorithmAsString() {
@@ -75793,7 +75793,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraSamlSpSigningAlgorithm new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public void setSamlSpSigningAlgorithm(ZAttrProvisioning.SamlSpSigningAlgorithm zimbraSamlSpSigningAlgorithm) throws com.zimbra.common.service.ServiceException {
@@ -75813,7 +75813,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public Map<String,Object> setSamlSpSigningAlgorithm(ZAttrProvisioning.SamlSpSigningAlgorithm zimbraSamlSpSigningAlgorithm, Map<String,Object> attrs) {
@@ -75832,7 +75832,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param zimbraSamlSpSigningAlgorithm new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public void setSamlSpSigningAlgorithmAsString(String zimbraSamlSpSigningAlgorithm) throws com.zimbra.common.service.ServiceException {
@@ -75852,7 +75852,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public Map<String,Object> setSamlSpSigningAlgorithmAsString(String zimbraSamlSpSigningAlgorithm, Map<String,Object> attrs) {
@@ -75870,7 +75870,7 @@ public abstract class ZAttrConfig extends Entry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public void unsetSamlSpSigningAlgorithm() throws com.zimbra.common.service.ServiceException {
@@ -75889,7 +75889,7 @@ public abstract class ZAttrConfig extends Entry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public Map<String,Object> unsetSamlSpSigningAlgorithm(Map<String,Object> attrs) {
