@@ -18149,7 +18149,7 @@ public abstract class ZAttrServer extends NamedEntry {
      *
      * @return zimbraMFAIdpDbCleanupIntervalDays, or 7 if unset
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public int getMFAIdpDbCleanupIntervalDays() {
@@ -18163,7 +18163,7 @@ public abstract class ZAttrServer extends NamedEntry {
      * @param zimbraMFAIdpDbCleanupIntervalDays new value
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public void setMFAIdpDbCleanupIntervalDays(int zimbraMFAIdpDbCleanupIntervalDays) throws com.zimbra.common.service.ServiceException {
@@ -18180,7 +18180,7 @@ public abstract class ZAttrServer extends NamedEntry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public Map<String,Object> setMFAIdpDbCleanupIntervalDays(int zimbraMFAIdpDbCleanupIntervalDays, Map<String,Object> attrs) {
@@ -18195,7 +18195,7 @@ public abstract class ZAttrServer extends NamedEntry {
      *
      * @throws com.zimbra.common.service.ServiceException if error during update
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public void unsetMFAIdpDbCleanupIntervalDays() throws com.zimbra.common.service.ServiceException {
@@ -18211,7 +18211,7 @@ public abstract class ZAttrServer extends NamedEntry {
      * @param attrs existing map to populate, or null to create a new map
      * @return populated map to pass into Provisioning.modifyAttrs
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public Map<String,Object> unsetMFAIdpDbCleanupIntervalDays(Map<String,Object> attrs) {

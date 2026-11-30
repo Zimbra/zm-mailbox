@@ -7542,7 +7542,7 @@ public class ZAttrProvisioning {
     /**
      * Flag to check whether Zimbra native mobile app is enabled
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4164)
     public static final String A_zimbraFeatureNativeMobileAppEnabled = "zimbraFeatureNativeMobileAppEnabled";
@@ -8723,7 +8723,7 @@ public class ZAttrProvisioning {
     /**
      * Global Zimbra deployment version
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4190)
     public static final String A_zimbraGlobalVersion = "zimbraGlobalVersion";
@@ -10911,7 +10911,7 @@ public class ZAttrProvisioning {
      * Number of IdP MFA authentication failures after which new
      * authentication attempts are temporarily blocked.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4180)
     public static final String A_zimbraMfaIdpAuthFailCount = "zimbraMfaIdpAuthFailCount";
@@ -10920,7 +10920,7 @@ public class ZAttrProvisioning {
      * Interval, in days, between cleanup runs for expired IdP MFA
      * authentication data. Mailbox restart is required to apply a change.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4179)
     public static final String A_zimbraMFAIdpDbCleanupIntervalDays = "zimbraMFAIdpDbCleanupIntervalDays";
@@ -10929,7 +10929,7 @@ public class ZAttrProvisioning {
      * Maximum age, in days, of IdP MFA authentication data before full
      * reauthentication is required.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4178)
     public static final String A_zimbraMfaIdpHardReauthInDays = "zimbraMfaIdpHardReauthInDays";
@@ -10938,7 +10938,7 @@ public class ZAttrProvisioning {
      * Maximum number of rejected credential signatures retained per user in
      * the IdP MFA suppression cache.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4181)
     public static final String A_zimbraMfaIdpSuppressionCacheSize = "zimbraMfaIdpSuppressionCacheSize";
@@ -10947,7 +10947,7 @@ public class ZAttrProvisioning {
      * Secret used for MFA webhook authentication.Single-valued attribute
      * storing only the webhook secret value.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4186)
     public static final String A_zimbraMfaWebhookSecret = "zimbraMfaWebhookSecret";
@@ -10956,7 +10956,7 @@ public class ZAttrProvisioning {
      * HTTP header name used for MFA webhook secret authentication. Defaults
      * to Authorization.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4187)
     public static final String A_zimbraMfaWebhookSecretKey = "zimbraMfaWebhookSecretKey";
@@ -11064,7 +11064,7 @@ public class ZAttrProvisioning {
      * deviceJSON(encrypted) (Firebase device JSON), bundleVersion,
      * bundleInstalledAt.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4172)
     public static final String A_zimbraMobileAppFCMDeviceDetails = "zimbraMobileAppFCMDeviceDetails";
@@ -11075,7 +11075,7 @@ public class ZAttrProvisioning {
      * serverJSON(encrypted) (Firebase service-account JSON), bundleVersion,
      * bundleInstalledAt.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4171)
     public static final String A_zimbraMobileAppFCMServerDetails = "zimbraMobileAppFCMServerDetails";
@@ -11749,7 +11749,7 @@ public class ZAttrProvisioning {
      * Flag to check whether push notification is enabled for a particular
      * user.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4183)
     public static final String A_zimbraMobilePushNotificationEnabled = "zimbraMobilePushNotificationEnabled";
@@ -13142,7 +13142,7 @@ public class ZAttrProvisioning {
     /**
      * Number of days for which data should be retained in mobile device.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4185)
     public static final String A_zimbraNativeMobileAppLocalDataRetentionDays = "zimbraNativeMobileAppLocalDataRetentionDays";
@@ -13150,7 +13150,7 @@ public class ZAttrProvisioning {
     /**
      * Maximum stored data in mobile device.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4182)
     public static final String A_zimbraNativeMobileAppMaxLocalDataSize = "zimbraNativeMobileAppMaxLocalDataSize";
@@ -13160,7 +13160,7 @@ public class ZAttrProvisioning {
      * platform keys are iOS and android. Each platform must contain a
      * minVersion string in major.minor.patch format.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4184)
     public static final String A_zimbraNativeMobileAppMinVersionSupported = "zimbraNativeMobileAppMinVersionSupported";
@@ -13398,7 +13398,7 @@ public class ZAttrProvisioning {
      * ms - milliseconds. If time unit is not specified, the default is
      * s(seconds).
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public static final String A_zimbraOAuthAccessTokenLifetime = "zimbraOAuthAccessTokenLifetime";
@@ -13434,7 +13434,7 @@ public class ZAttrProvisioning {
     /**
      * Controls whether persistent sessions are enabled for OAuth clients.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4175)
     public static final String A_zimbraOAuthPersistentSessionEnabled = "zimbraOAuthPersistentSessionEnabled";
@@ -13447,7 +13447,7 @@ public class ZAttrProvisioning {
      * seconds, d - days, ms - milliseconds. If time unit is not specified,
      * the default is s(seconds).
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public static final String A_zimbraOAuthRefreshTokenLifetime = "zimbraOAuthRefreshTokenLifetime";
@@ -15902,7 +15902,7 @@ public class ZAttrProvisioning {
      * payloads (SKELETAL: type only, SENDER_ONLY: sender, FULL_PREVIEW:
      * sender, subject, timestamp)
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4174)
     public static final String A_zimbraPushNotificationDisclosureLevel = "zimbraPushNotificationDisclosureLevel";
@@ -15911,7 +15911,7 @@ public class ZAttrProvisioning {
      * Specifies the payload mode for FCM push notifications (OPAQUE,
      * CONFIGURABLE, E2EE)
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4173)
     public static final String A_zimbraPushNotificationPayloadMode = "zimbraPushNotificationPayloadMode";
@@ -16701,7 +16701,7 @@ public class ZAttrProvisioning {
      * its subpaths). off disables CSP, report-only reports violations in the
      * browser console without blocking, and enforce blocks violations.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4188)
     public static final String A_zimbraReverseProxyModernCSP = "zimbraReverseProxyModernCSP";
@@ -16714,7 +16714,7 @@ public class ZAttrProvisioning {
      * the Modern UI HTML. Place it inside quotes, e.g.
      * &#039;nonce-{{nonce}}&#039;, followed by a non-word character.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4189)
     public static final String A_zimbraReverseProxyModernCSPPolicy = "zimbraReverseProxyModernCSPPolicy";
@@ -17303,7 +17303,7 @@ public class ZAttrProvisioning {
      * configuration when unset on the domain. Defaults to SHA256 when no
      * value is configured.
      *
-     * @since ZCS 10.1.22
+     * @since ZCS 10.1.23
      */
     @ZAttr(id=4170)
     public static final String A_zimbraSamlSpSigningAlgorithm = "zimbraSamlSpSigningAlgorithm";
