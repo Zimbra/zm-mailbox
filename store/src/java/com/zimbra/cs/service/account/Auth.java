@@ -77,6 +77,7 @@ import com.zimbra.cs.util.SkinUtil;
 import com.zimbra.soap.SoapEngine;
 import com.zimbra.soap.SoapServlet;
 import com.zimbra.soap.ZimbraSoapContext;
+import static com.zimbra.common.soap.OAuthConstants.AUTH_TYPE_ZM_OAUTH2;
 import static com.zimbra.cs.account.AuthTokenUtil.getOrigAuthData;
 
 /**
@@ -128,7 +129,7 @@ public class Auth extends AccountDocumentHandler {
             if (server != null && localServer != null && !server.getId().equals(localServer.getId())) {
                 ZimbraLog.account.debug("Proxying OAuth auth request for account=%s to target server=%s",
                         acct.getName(), server.getName());
-                request.addAttribute("authType", OAuthConstants.AUTH_TYPE_ZM_OAUTH2);
+                zsc.setAuthType(AUTH_TYPE_ZM_OAUTH2);
                 return proxyRequest(request, context, server);
             }
         }
