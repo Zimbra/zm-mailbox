@@ -1,3 +1,34 @@
+# Agents
+
+This repository includes specialized agents for coordinating work across Zimbra repositories.
+
+## zimbra-engineer
+
+**Master Zimbra engineer** for a groomed Jira ticket across explicitly named repositories.
+
+**Use for:** planning, implementation, running existing tests, or generating JUnit tests for changed files.
+
+**Modes:**
+- **Plan** — Analyze ticket scope, dependencies, and risk assessment
+- **Code** — Implement changes across repositories following Zimbra engineering rules
+- **JunitTestRun** — Execute existing test suites
+- **JunitTestWrite** — Generate JUnit tests for changed files or explicit paths
+
+**Required input:**
+```
+Jira: <ZCS-, ZBUG-, or ZCICD-key>
+Ticket: <description, acceptance criteria, constraints, dependencies>
+Repositories: <explicit repository names>
+Mode: Plan | Code | JunitTestRun | JunitTestWrite
+Tests: <optional for JunitTestRun>
+Files: <required for JunitTestWrite>
+Base: <optional Git ref; otherwise uses staged/unstaged changes>
+```
+
+The agent loads private sibling `zm-ai-common` guidance, Zimbra engineering rules, and repository-specific instructions.
+
+---
+
 # Translation work
 
 Use the shared **zimbra-translation** skill for requests to add a language, fix a
