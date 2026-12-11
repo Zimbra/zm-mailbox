@@ -42165,6 +42165,78 @@ public abstract class ZAttrCos extends NamedEntry {
     }
 
     /**
+     * Receive Inbox folder only notifications
+     *
+     * @return zimbraPrefInboxOnlyMobileNotifications, or false if unset
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4191)
+    public boolean isPrefInboxOnlyMobileNotifications() {
+        return getBooleanAttr(Provisioning.A_zimbraPrefInboxOnlyMobileNotifications, false, true);
+    }
+
+    /**
+     * Receive Inbox folder only notifications
+     *
+     * @param zimbraPrefInboxOnlyMobileNotifications new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4191)
+    public void setPrefInboxOnlyMobileNotifications(boolean zimbraPrefInboxOnlyMobileNotifications) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefInboxOnlyMobileNotifications, zimbraPrefInboxOnlyMobileNotifications ? TRUE : FALSE);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Receive Inbox folder only notifications
+     *
+     * @param zimbraPrefInboxOnlyMobileNotifications new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4191)
+    public Map<String,Object> setPrefInboxOnlyMobileNotifications(boolean zimbraPrefInboxOnlyMobileNotifications, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefInboxOnlyMobileNotifications, zimbraPrefInboxOnlyMobileNotifications ? TRUE : FALSE);
+        return attrs;
+    }
+
+    /**
+     * Receive Inbox folder only notifications
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4191)
+    public void unsetPrefInboxOnlyMobileNotifications() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefInboxOnlyMobileNotifications, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Receive Inbox folder only notifications
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4191)
+    public Map<String,Object> unsetPrefInboxOnlyMobileNotifications(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefInboxOnlyMobileNotifications, "");
+        return attrs;
+    }
+
+    /**
      * Retention period of read messages in the Inbox folder. 0 means that
      * all messages will be retained. . Must be in valid duration format:
      * {digits}{time-unit}. digits: 0-9, time-unit: [hmsd]|ms. h - hours, m -
