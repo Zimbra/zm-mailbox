@@ -16,6 +16,6 @@
  */
 
 /**
- * Unit tests for SOAP Account service messages, requests, and response serialization.
+ * Unit tests for the account SOAP request classes.
  */
 package com.zimbra.soap.account;

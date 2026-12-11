@@ -31,6 +31,8 @@ import javax.servlet.ServletRequest;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import org.apache.commons.lang.StringUtils;
+import org.dom4j.QName;
+
 import com.zimbra.common.account.Key;
 import com.zimbra.common.account.Key.AccountBy;
 import com.zimbra.common.account.ZAttrProvisioning.AutoProvAuthMech;
@@ -574,10 +576,11 @@ public class Auth extends AccountDocumentHandler {
         return "two-factor authentication setup required. Allowed method:" + Arrays.asList(twoFactorAuthMethodAllowed);
     }
 
-    private Element doResponse(Element request, AuthToken at, ZimbraSoapContext zsc,
+    protected Element doResponse(Element request, AuthToken at, ZimbraSoapContext zsc,
             Map<String, Object> context, Account acct, boolean csrfSupport, TrustedDeviceToken td, String deviceId)
     throws ServiceException {
-        Element response = zsc.createElement(AccountConstants.AUTH_RESPONSE);
+        Element response = zsc.createElement(getResponseQName());
+
         boolean isOAuthRequested = OAuthUtil.isOAuthRequested(request, context);
         if (isOAuthRequested) {
             response.addNonUniqueElement(OAuthConstants.OAUTH_ACCESS_TOKEN).setText(getOrigAuthData(at));
@@ -677,5 +680,14 @@ public class Auth extends AccountDocumentHandler {
         String aid = at.getAdminAccountId();
         if (aid != null && !aid.equals(id))
             AccountUtil.addAccountToLogContext(prov, aid, ZimbraLog.C_ANAME, ZimbraLog.C_AID, null);
+    }
+
+    /**
+     * Returns the name of the response element that {@code doResponse} builds.
+     *
+     * @return the response QName
+     */
+    protected QName getResponseQName() {
+        return AccountConstants.AUTH_RESPONSE;
     }
 }
