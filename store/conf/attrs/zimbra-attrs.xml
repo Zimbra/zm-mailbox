@@ -10791,13 +10791,11 @@ TODO: delete them permanently from here
 </attr>
 <attr id="4175" name="zimbraOAuthPersistentSessionEnabled" type="boolean" cardinality="single" optionalIn="globalConfig,domain,cos,account" flags="accountInfo,domainInherited,accountCosDomainInherited,domainAdminModifiable" since="10.1.23">
   <globalConfigValue>FALSE</globalConfigValue>
-  <defaultCOSValue>FALSE</defaultCOSValue>
   <desc>Controls whether persistent sessions are enabled for OAuth clients.</desc>
 </attr>
 
 <attr id="4176" name="zimbraOAuthRefreshTokenLifetime" type="duration" callback="OAuthRefreshTokenLifetime" cardinality="single" optionalIn="globalConfig,domain,cos,account" flags="accountInfo,domainInherited,accountCosDomainInherited,domainAdminModifiable" since="10.1.23">
   <globalConfigValue>30d</globalConfigValue>
-  <defaultCOSValue>30d</defaultCOSValue>
   <desc>
     Lifetime of the OAuth refresh token Values range from
     1d to 365d. A value of 0 or 0d disables persistent sessions for the
@@ -10807,7 +10805,6 @@ TODO: delete them permanently from here
 
 <attr id="4177" name="zimbraOAuthAccessTokenLifetime" type="duration" callback="OAuthAccessTokenLifetime" cardinality="single" optionalIn="globalConfig,domain,cos,account" flags="accountInfo,domainInherited,accountCosDomainInherited,domainAdminModifiable" since="10.1.23">
   <globalConfigValue>1h</globalConfigValue>
-  <defaultCOSValue>1h</defaultCOSValue>
   <desc>
     Lifetime of the OAuth access token issued for
     OAuth sessions.
