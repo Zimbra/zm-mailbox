@@ -31489,13 +31489,13 @@ public abstract class ZAttrCos extends NamedEntry {
      *
      * @see #getOAuthAccessTokenLifetimeAsString()
      *
-     * @return zimbraOAuthAccessTokenLifetime in millseconds, or 3600000 (1h)  if unset
+     * @return zimbraOAuthAccessTokenLifetime in millseconds, or -1 if unset
      *
      * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public long getOAuthAccessTokenLifetime() {
-        return getTimeInterval(Provisioning.A_zimbraOAuthAccessTokenLifetime, 3600000L, true);
+        return getTimeInterval(Provisioning.A_zimbraOAuthAccessTokenLifetime, -1L, true);
     }
 
     /**
@@ -31505,13 +31505,13 @@ public abstract class ZAttrCos extends NamedEntry {
      * ms - milliseconds. If time unit is not specified, the default is
      * s(seconds).
      *
-     * @return zimbraOAuthAccessTokenLifetime, or "1h" if unset
+     * @return zimbraOAuthAccessTokenLifetime, or null if unset
      *
      * @since ZCS 10.1.23
      */
     @ZAttr(id=4177)
     public String getOAuthAccessTokenLifetimeAsString() {
-        return getAttr(Provisioning.A_zimbraOAuthAccessTokenLifetime, "1h", true);
+        return getAttr(Provisioning.A_zimbraOAuthAccessTokenLifetime, null, true);
     }
 
     /**
@@ -31674,13 +31674,13 @@ public abstract class ZAttrCos extends NamedEntry {
      *
      * @see #getOAuthRefreshTokenLifetimeAsString()
      *
-     * @return zimbraOAuthRefreshTokenLifetime in millseconds, or 2592000000 (30d)  if unset
+     * @return zimbraOAuthRefreshTokenLifetime in millseconds, or -1 if unset
      *
      * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public long getOAuthRefreshTokenLifetime() {
-        return getTimeInterval(Provisioning.A_zimbraOAuthRefreshTokenLifetime, 2592000000L, true);
+        return getTimeInterval(Provisioning.A_zimbraOAuthRefreshTokenLifetime, -1L, true);
     }
 
     /**
@@ -31691,13 +31691,13 @@ public abstract class ZAttrCos extends NamedEntry {
      * seconds, d - days, ms - milliseconds. If time unit is not specified,
      * the default is s(seconds).
      *
-     * @return zimbraOAuthRefreshTokenLifetime, or "30d" if unset
+     * @return zimbraOAuthRefreshTokenLifetime, or null if unset
      *
      * @since ZCS 10.1.23
      */
     @ZAttr(id=4176)
     public String getOAuthRefreshTokenLifetimeAsString() {
-        return getAttr(Provisioning.A_zimbraOAuthRefreshTokenLifetime, "30d", true);
+        return getAttr(Provisioning.A_zimbraOAuthRefreshTokenLifetime, null, true);
     }
 
     /**
