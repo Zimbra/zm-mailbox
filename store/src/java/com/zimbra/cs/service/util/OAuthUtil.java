@@ -32,22 +32,11 @@ public final class OAuthUtil {
                         OAuthConstants.AUTH_TYPE_ZM_OAUTH2.equalsIgnoreCase(headerVal)) {
                     return true;
                 }
-                if ("true".equalsIgnoreCase(httpRequest.getHeader(OAuthConstants.AUTH_TYPE_ZM_OAUTH2))) {
-                    return true;
-                }
             }
             Object contextAuthType = context.get("authType");
             if (contextAuthType != null) {
                 return contextAuthType instanceof String
                         && OAuthConstants.AUTH_TYPE_ZM_OAUTH2.equalsIgnoreCase((String) contextAuthType);
-            }
-        }
-        if (request != null) {
-            String authTypeAttr = request.getAttribute("authType", null);
-            if (!StringUtil.isNullOrEmpty(authTypeAttr)
-                    && OAuthConstants.AUTH_TYPE_ZM_OAUTH2.equalsIgnoreCase(
-                    authTypeAttr)) {
-                return true;
             }
         }
         return false;
