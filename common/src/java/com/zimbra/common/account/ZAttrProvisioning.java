@@ -14907,6 +14907,14 @@ public class ZAttrProvisioning {
     public static final String A_zimbraPrefIMYahooId = "zimbraPrefIMYahooId";
 
     /**
+     * Receive Inbox folder only notifications
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4191)
+    public static final String A_zimbraPrefInboxOnlyMobileNotifications = "zimbraPrefInboxOnlyMobileNotifications";
+
+    /**
      * Retention period of read messages in the Inbox folder. 0 means that
      * all messages will be retained. . Must be in valid duration format:
      * {digits}{time-unit}. digits: 0-9, time-unit: [hmsd]|ms. h - hours, m -
