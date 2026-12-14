@@ -407,8 +407,10 @@ public class ZimbraServlet extends HttpServlet {
             String hname = (String) enm.nextElement(), hlc = hname.toLowerCase();
             if (hlc.equals("x-zimbra-hopcount"))
                 try { hopcount = Math.max(Integer.parseInt(req.getHeader(hname)), 0); } catch (NumberFormatException e) { }
-            else if (hlc.startsWith("x-") || hlc.startsWith("content-") || hlc.equals("authorization"))
+            else if (hlc.startsWith("x-") || (hlc.startsWith("content-") && !hlc.equals("content-length"))
+                    || hlc.equals("authorization")) {
                 method.addHeader(hname, req.getHeader(hname));
+            }
         }
         if (hopcount >= MAX_PROXY_HOPCOUNT)
             throw ServiceException.TOO_MANY_HOPS(HttpUtil.getFullRequestURL(req));
