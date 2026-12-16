@@ -52,38 +52,44 @@ public class OAuthUtilTest {
     }
 
     @Test
-    public void testIsOAuthRequestedViaLegacyBooleanHeaderReturnsTrue() {
+    public void testIsOAuthRequestedViaLegacyBooleanHeaderReturnsFalse() {
         Mockito.when(mockHttpRequest.getHeader(OAuthConstants.HEADER_AUTH_TYPE))
                 .thenReturn(null);
         Mockito.when(mockHttpRequest.getHeader(OAuthConstants.AUTH_TYPE_ZM_OAUTH2))
                 .thenReturn("true");
         boolean result = OAuthUtil.isOAuthRequested(null, context);
-        Assert.assertTrue(
-                "Should detect OAuth when the legacy OAuth header is true",
+        Assert.assertFalse(
+                "Should not detect OAuth from the legacy boolean header",
                 result);
     }
 
     @Test
-    public void testIsOAuthRequestedViaXmlAttributeReturnsTrue() {
-        Element requestElement = new Element.XMLElement("EndSessionRequest");
-        requestElement.addAttribute(
-                OAuthConstants.HEADER_AUTH_TYPE,
-                OAuthConstants.AUTH_TYPE_ZM_OAUTH2);
+    public void testIsOAuthRequestedViaAuthTypeHeaderReturnsTrue() {
+        Mockito.when(mockHttpRequest.getHeader("authType"))
+                .thenReturn(OAuthConstants.AUTH_TYPE_ZM_OAUTH2);
+        boolean result = OAuthUtil.isOAuthRequested(null, context);
+        Assert.assertTrue(
+                "Should detect OAuth when authType header is ZM_OAUTH2_1.0",
+                result);
+    }
+
+    @Test
+    public void testIsOAuthRequestedViaIncomingAuthTypeAttributeReturnsFalse() {
+        Element requestElement = new Element.XMLElement("AuthRequest");
+        requestElement.addAttribute("authType", OAuthConstants.AUTH_TYPE_ZM_OAUTH2);
         boolean result = OAuthUtil.isOAuthRequested(requestElement, context);
-        Assert.assertTrue(
-                "Should detect OAuth when the OAuth XML attribute is ZM_OAUTH2_1.0",
+        Assert.assertFalse(
+                "Should not detect OAuth from a request-body attribute",
                 result);
     }
 
     @Test
-    public void testIsOAuthRequestedViaXmlAttributeCaseInsensitiveReturnsTrue() {
-        Element requestElement = new Element.XMLElement("EndSessionRequest");
-        requestElement.addAttribute(
-                OAuthConstants.HEADER_AUTH_TYPE,
-                "zm_oauth2_1.0");
-        boolean result = OAuthUtil.isOAuthRequested(requestElement, null);
+    public void testIsOAuthRequestedViaContextAuthTypeReturnsTrue() {
+        Map<String, Object> contextWithAuthType = new HashMap<>();
+        contextWithAuthType.put("authType", "zm_oauth2_1.0");
+        boolean result = OAuthUtil.isOAuthRequested(null, contextWithAuthType);
         Assert.assertTrue(
-                "Should match the OAuth XML attribute case-insensitively with null context",
+                "Should match context authType case-insensitively",
                 result);
     }
 
@@ -104,14 +110,14 @@ public class OAuthUtilTest {
     }
 
     @Test
-    public void testIsOAuthRequestedNullContextWithValidXmlAttributeReturnsTrue() {
+    public void testIsOAuthRequestedNullContextReturnsFalse() {
         Element requestElement = new Element.XMLElement("EndSessionRequest");
         requestElement.addAttribute(
                 OAuthConstants.HEADER_AUTH_TYPE,
                 OAuthConstants.AUTH_TYPE_ZM_OAUTH2);
         boolean result = OAuthUtil.isOAuthRequested(requestElement, null);
-        Assert.assertTrue(
-                "Should detect the OAuth XML attribute even when context is null",
+        Assert.assertFalse(
+                "Should not detect OAuth from the request when context is null",
                 result);
     }
 
@@ -124,15 +130,12 @@ public class OAuthUtilTest {
     }
 
     @Test
-    public void testIsOAuthRequestedContextWithoutServletRequestFallbackToElement() {
+    public void testIsOAuthRequestedContextWithoutServletRequestUsesContextAuthType() {
         Map<String, Object> emptyContext = new HashMap<>();
-        Element requestElement = new Element.XMLElement("EndSessionRequest");
-        requestElement.addAttribute(
-                OAuthConstants.HEADER_AUTH_TYPE,
-                OAuthConstants.AUTH_TYPE_ZM_OAUTH2);
-        boolean result = OAuthUtil.isOAuthRequested(requestElement, emptyContext);
+        emptyContext.put("authType", OAuthConstants.AUTH_TYPE_ZM_OAUTH2);
+        boolean result = OAuthUtil.isOAuthRequested(null, emptyContext);
         Assert.assertTrue(
-                "Should fall back to the XML attribute when the servlet request is missing",
+                "Should detect OAuth from context when the servlet request is missing",
                 result);
     }
 }
