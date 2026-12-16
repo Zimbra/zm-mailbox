@@ -2084,6 +2084,24 @@ public class ZAttrProvisioning {
         public boolean isInternet() { return this == internet;}
     }
 
+    public static enum PrefMobileNotificationMode {
+        ALL("ALL"),
+        INBOX_ONLY("INBOX_ONLY"),
+        CUSTOM("CUSTOM");
+        private String mValue;
+        private PrefMobileNotificationMode(String value) { mValue = value; }
+        public String toString() { return mValue; }
+        public static PrefMobileNotificationMode fromString(String s) throws ServiceException {
+            for (PrefMobileNotificationMode value : values()) {
+                if (value.mValue.equals(s)) return value;
+             }
+             throw ServiceException.INVALID_REQUEST("invalid value: "+s+", valid values: "+ Arrays.asList(values()), null);
+        }
+        public boolean isALL() { return this == ALL;}
+        public boolean isINBOX_ONLY() { return this == INBOX_ONLY;}
+        public boolean isCUSTOM() { return this == CUSTOM;}
+    }
+
     public static enum PrefOutOfOfficeFreeBusyStatus {
         BUSY("BUSY"),
         OUTOFOFFICE("OUTOFOFFICE");
@@ -15208,6 +15226,14 @@ public class ZAttrProvisioning {
     public static final String A_zimbraPrefMessageViewHtmlPreferred = "zimbraPrefMessageViewHtmlPreferred";
 
     /**
+     * Mobile notification mode for the user
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public static final String A_zimbraPrefMobileNotificationMode = "zimbraPrefMobileNotificationMode";
+
+    /**
      * RFC822 email address for email notifications
      */
     @ZAttr(id=127)
@@ -15218,6 +15244,15 @@ public class ZAttrProvisioning {
      */
     @ZAttr(id=126)
     public static final String A_zimbraPrefNewMailNotificationEnabled = "zimbraPrefNewMailNotificationEnabled";
+
+    /**
+     * Comma-separated list of folder IDs used for custom mobile
+     * notifications
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4193)
+    public static final String A_zimbraPrefNotificationFolders = "zimbraPrefNotificationFolders";
 
     /**
      * whether or not the client opens a new msg/conv in a new window (via

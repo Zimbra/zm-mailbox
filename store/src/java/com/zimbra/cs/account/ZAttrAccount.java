@@ -55914,6 +55914,137 @@ public abstract class ZAttrAccount  extends MailTarget {
     }
 
     /**
+     * Mobile notification mode for the user
+     *
+     * <p>Valid values: [ALL, INBOX_ONLY, CUSTOM]
+     *
+     * @return zimbraPrefMobileNotificationMode, or null if unset and/or has invalid value
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public ZAttrProvisioning.PrefMobileNotificationMode getPrefMobileNotificationMode() {
+        try { String v = getAttr(Provisioning.A_zimbraPrefMobileNotificationMode, true, true); return v == null ? null : ZAttrProvisioning.PrefMobileNotificationMode.fromString(v); } catch(com.zimbra.common.service.ServiceException e) { return null; }
+    }
+
+    /**
+     * Mobile notification mode for the user
+     *
+     * <p>Valid values: [ALL, INBOX_ONLY, CUSTOM]
+     *
+     * @return zimbraPrefMobileNotificationMode, or null if unset
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public String getPrefMobileNotificationModeAsString() {
+        return getAttr(Provisioning.A_zimbraPrefMobileNotificationMode, null, true);
+    }
+
+    /**
+     * Mobile notification mode for the user
+     *
+     * <p>Valid values: [ALL, INBOX_ONLY, CUSTOM]
+     *
+     * @param zimbraPrefMobileNotificationMode new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public void setPrefMobileNotificationMode(ZAttrProvisioning.PrefMobileNotificationMode zimbraPrefMobileNotificationMode) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefMobileNotificationMode, zimbraPrefMobileNotificationMode.toString());
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Mobile notification mode for the user
+     *
+     * <p>Valid values: [ALL, INBOX_ONLY, CUSTOM]
+     *
+     * @param zimbraPrefMobileNotificationMode new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public Map<String,Object> setPrefMobileNotificationMode(ZAttrProvisioning.PrefMobileNotificationMode zimbraPrefMobileNotificationMode, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefMobileNotificationMode, zimbraPrefMobileNotificationMode.toString());
+        return attrs;
+    }
+
+    /**
+     * Mobile notification mode for the user
+     *
+     * <p>Valid values: [ALL, INBOX_ONLY, CUSTOM]
+     *
+     * @param zimbraPrefMobileNotificationMode new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public void setPrefMobileNotificationModeAsString(String zimbraPrefMobileNotificationMode) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefMobileNotificationMode, zimbraPrefMobileNotificationMode);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Mobile notification mode for the user
+     *
+     * <p>Valid values: [ALL, INBOX_ONLY, CUSTOM]
+     *
+     * @param zimbraPrefMobileNotificationMode new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public Map<String,Object> setPrefMobileNotificationModeAsString(String zimbraPrefMobileNotificationMode, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefMobileNotificationMode, zimbraPrefMobileNotificationMode);
+        return attrs;
+    }
+
+    /**
+     * Mobile notification mode for the user
+     *
+     * <p>Valid values: [ALL, INBOX_ONLY, CUSTOM]
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public void unsetPrefMobileNotificationMode() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefMobileNotificationMode, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Mobile notification mode for the user
+     *
+     * <p>Valid values: [ALL, INBOX_ONLY, CUSTOM]
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4192)
+    public Map<String,Object> unsetPrefMobileNotificationMode(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefMobileNotificationMode, "");
+        return attrs;
+    }
+
+    /**
      * RFC822 email address for email notifications
      *
      * @return zimbraPrefNewMailNotificationAddress, or null if unset
@@ -56034,6 +56165,83 @@ public abstract class ZAttrAccount  extends MailTarget {
     public Map<String,Object> unsetPrefNewMailNotificationEnabled(Map<String,Object> attrs) {
         if (attrs == null) attrs = new HashMap<String,Object>();
         attrs.put(Provisioning.A_zimbraPrefNewMailNotificationEnabled, "");
+        return attrs;
+    }
+
+    /**
+     * Comma-separated list of folder IDs used for custom mobile
+     * notifications
+     *
+     * @return zimbraPrefNotificationFolders, or null if unset
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4193)
+    public String getPrefNotificationFolders() {
+        return getAttr(Provisioning.A_zimbraPrefNotificationFolders, null, true);
+    }
+
+    /**
+     * Comma-separated list of folder IDs used for custom mobile
+     * notifications
+     *
+     * @param zimbraPrefNotificationFolders new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4193)
+    public void setPrefNotificationFolders(String zimbraPrefNotificationFolders) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefNotificationFolders, zimbraPrefNotificationFolders);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Comma-separated list of folder IDs used for custom mobile
+     * notifications
+     *
+     * @param zimbraPrefNotificationFolders new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4193)
+    public Map<String,Object> setPrefNotificationFolders(String zimbraPrefNotificationFolders, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefNotificationFolders, zimbraPrefNotificationFolders);
+        return attrs;
+    }
+
+    /**
+     * Comma-separated list of folder IDs used for custom mobile
+     * notifications
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4193)
+    public void unsetPrefNotificationFolders() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefNotificationFolders, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Comma-separated list of folder IDs used for custom mobile
+     * notifications
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4193)
+    public Map<String,Object> unsetPrefNotificationFolders(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraPrefNotificationFolders, "");
         return attrs;
     }
 
