@@ -82,6 +82,9 @@ public class AutoDiscoverServlet extends ZimbraServlet {
     private static final String NS        = "http://schemas.microsoft.com/exchange/autodiscover/responseschema/2006";
     private static final String XSI_NS    = "http://www.w3.org/2001/XMLSchema-instance";
     private static final String XSD_NS    = "http://www.w3.org/2001/XMLSchema";
+    public static final String DEVICE_ID = "DeviceId";
+
+    public static final String DEVICE_TYPE = "DeviceType";
 
     @Override
     public void init() throws ServletException {
@@ -375,6 +378,12 @@ public class AutoDiscoverServlet extends ZimbraServlet {
                 authCtxt.put(AuthContext.AC_REMOTE_IP, ZimbraServlet.getClientIp(req));
                 authCtxt.put(AuthContext.AC_ACCOUNT_NAME_PASSEDIN, userPassedIn);
                 authCtxt.put(AuthContext.AC_USER_AGENT, req.getHeader("User-Agent"));
+                if (!isEwsClient(responseSchema)) {   // EAS only, EWS stays unchanged
+                    authCtxt.put(AuthContext.AC_SUB_PROTOCOL, AuthContext.SubProtocol.eas);
+                    authCtxt.put(AuthContext.AC_AUTH_REQUEST, req.getMethod());
+                    authCtxt.put(AuthContext.AC_DEVICE_ID, req.getParameter(DEVICE_ID));
+                    authCtxt.put(AuthContext.AC_DEVICE_TYPE, req.getParameter(DEVICE_TYPE));
+                }
                 prov.authAccount(account, pass, AuthContext.Protocol.zsync, authCtxt);
             } catch (ServiceException x) {
                 log.warn("User password mismatch; user=" + user);
