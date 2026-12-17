@@ -378,12 +378,7 @@ public class AutoDiscoverServlet extends ZimbraServlet {
                 authCtxt.put(AuthContext.AC_REMOTE_IP, ZimbraServlet.getClientIp(req));
                 authCtxt.put(AuthContext.AC_ACCOUNT_NAME_PASSEDIN, userPassedIn);
                 authCtxt.put(AuthContext.AC_USER_AGENT, req.getHeader("User-Agent"));
-                if (!isEwsClient(responseSchema)) {   // EAS only, EWS stays unchanged
-                    authCtxt.put(AuthContext.AC_SUB_PROTOCOL, AuthContext.SubProtocol.eas);
-                    authCtxt.put(AuthContext.AC_AUTH_REQUEST, req.getMethod());
-                    authCtxt.put(AuthContext.AC_DEVICE_ID, req.getParameter(DEVICE_ID));
-                    authCtxt.put(AuthContext.AC_DEVICE_TYPE, req.getParameter(DEVICE_TYPE));
-                }
+                addEasAuthContext(authCtxt, req, responseSchema);
                 prov.authAccount(account, pass, AuthContext.Protocol.zsync, authCtxt);
             } catch (ServiceException x) {
                 log.warn("User password mismatch; user=" + user);
@@ -410,6 +405,15 @@ public class AutoDiscoverServlet extends ZimbraServlet {
             log.warn("Account access error; user=" + user, x);
             sendError(resp, HttpServletResponse.SC_INTERNAL_SERVER_ERROR, "Account access error; user=" + user);
             return null;
+        }
+    }
+
+    static void addEasAuthContext(Map<String, Object> authCtxt, HttpServletRequest req, String responseSchema) {
+        if (!isEwsClient(responseSchema)) {   // EAS only, EWS stays unchanged
+            authCtxt.put(AuthContext.AC_SUB_PROTOCOL, AuthContext.SubProtocol.eas);
+            authCtxt.put(AuthContext.AC_AUTH_REQUEST, req.getMethod());
+            authCtxt.put(AuthContext.AC_DEVICE_ID, req.getParameter(DEVICE_ID));
+            authCtxt.put(AuthContext.AC_DEVICE_TYPE, req.getParameter(DEVICE_TYPE));
         }
     }
 
