@@ -1590,6 +1590,7 @@ public final class AdminConstants {
     public static final String A_RELEASE = "release";
     public static final String A_PLATFORM = "platform";
     public static final String A_BUILDTYPE = "buildtype";
+    public static final String A_RELEASE_NOTES_URL = "releaseNotesURL";
 
     // ZCS-19567 Multi-domain SAML - IdP metadata parsing (Admin SOAP)
     // Note: A_URL ("url") and E_CONTENT ("content") are reused for the request input.
