@@ -59,6 +59,8 @@ public class AccountService implements DocumentService {
         // prefs
         dispatcher.registerHandler(AccountConstants.GET_PREFS_REQUEST, new GetPrefs());
         dispatcher.registerHandler(AccountConstants.MODIFY_PREFS_REQUEST, new ModifyPrefs());
+        dispatcher.registerHandler(AccountConstants.GET_EULA_DETAILS_REQUEST, new GetEulaDetails());
+        dispatcher.registerHandler(AccountConstants.ACCEPT_EULA_DETAILS_REQUEST, new AcceptEulaDetails());
 
         dispatcher.registerHandler(AccountConstants.GET_INFO_REQUEST, new GetInfo());
         dispatcher.registerHandler(AccountConstants.GET_ACCOUNT_INFO_REQUEST, new GetAccountInfo());

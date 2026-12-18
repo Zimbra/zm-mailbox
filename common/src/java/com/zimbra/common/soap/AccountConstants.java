@@ -61,6 +61,10 @@ public class AccountConstants {
     public static final String E_SEND_TWO_FACTOR_AUTH_CODE_RESPONSE = "SendTwoFactorAuthCodeResponse";
     public static final String E_GET_PREFS_REQUEST = "GetPrefsRequest";
     public static final String E_GET_PREFS_RESPONSE = "GetPrefsResponse";
+    public static final String E_GET_EULA_DETAILS_REQUEST = "GetEulaDetailsRequest";
+    public static final String E_GET_EULA_DETAILS_RESPONSE = "GetEulaDetailsResponse";
+    public static final String E_ACCEPT_EULA_DETAILS_REQUEST = "AcceptEulaDetailsRequest";
+    public static final String E_ACCEPT_EULA_DETAILS_RESPONSE = "AcceptEulaDetailsResponse";
     public static final String E_GET_INFO_REQUEST = "GetInfoRequest";
     public static final String E_GET_INFO_RESPONSE = "GetInfoResponse";
     public static final String E_GET_ACCOUNT_INFO_REQUEST = "GetAccountInfoRequest";
@@ -245,6 +249,10 @@ public class AccountConstants {
     // prefs
     public static final QName GET_PREFS_REQUEST = QName.get(E_GET_PREFS_REQUEST, NAMESPACE);
     public static final QName GET_PREFS_RESPONSE = QName.get(E_GET_PREFS_RESPONSE, NAMESPACE);
+    public static final QName GET_EULA_DETAILS_REQUEST = QName.get(E_GET_EULA_DETAILS_REQUEST, NAMESPACE);
+    public static final QName GET_EULA_DETAILS_RESPONSE = QName.get(E_GET_EULA_DETAILS_RESPONSE, NAMESPACE);
+    public static final QName ACCEPT_EULA_DETAILS_REQUEST = QName.get(E_ACCEPT_EULA_DETAILS_REQUEST, NAMESPACE);
+    public static final QName ACCEPT_EULA_DETAILS_RESPONSE = QName.get(E_ACCEPT_EULA_DETAILS_RESPONSE, NAMESPACE);
     public static final QName GET_INFO_REQUEST = QName.get(E_GET_INFO_REQUEST, NAMESPACE);
     public static final QName GET_INFO_RESPONSE = QName.get(E_GET_INFO_RESPONSE, NAMESPACE);
     public static final QName GET_ACCOUNT_INFO_REQUEST = QName.get(E_GET_ACCOUNT_INFO_REQUEST, NAMESPACE);

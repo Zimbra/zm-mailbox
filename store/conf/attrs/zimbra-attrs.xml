@@ -10922,4 +10922,12 @@ TODO: delete them permanently from here
     <desc>Receive Inbox folder only notifications</desc>
   </attr>
 
+<attr id="9017" name="zimbraEulaDetails" type="cstring" cardinality="single" optionalIn="globalConfig" immutable="1" since="10.1.23">
+  <desc>Server-managed JSON containing the current EULA version and HTML.</desc>
+</attr>
+
+<attr id="9018" name="zimbraEulaAcceptance" type="cstring" cardinality="single" optionalIn="account" immutable="1" since="10.1.23">
+  <desc>Server-managed JSON containing the latest accepted EULA version and UTC acceptance time.</desc>
+</attr>
+
 </attrs>
