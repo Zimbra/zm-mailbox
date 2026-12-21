@@ -76,6 +76,8 @@ public final class JaxbUtil {
 
     static {
         MESSAGE_CLASSES = new Class<?>[] {
+            com.zimbra.soap.account.message.AcceptEulaDetailsRequest.class,
+            com.zimbra.soap.account.message.AcceptEulaDetailsResponse.class,
             com.zimbra.soap.account.message.AddDeviceTokenRequest.class,
             com.zimbra.soap.account.message.AddDeviceTokenResponse.class,
             com.zimbra.soap.account.message.AuthRequest.class,
@@ -132,6 +134,8 @@ public final class JaxbUtil {
             com.zimbra.soap.account.message.GetDistributionListMembersResponse.class,
             com.zimbra.soap.account.message.GetDistributionListRequest.class,
             com.zimbra.soap.account.message.GetDistributionListResponse.class,
+            com.zimbra.soap.account.message.GetEulaDetailsRequest.class,
+            com.zimbra.soap.account.message.GetEulaDetailsResponse.class,
             com.zimbra.soap.account.message.GetGcmSenderIdRequest.class,
             com.zimbra.soap.account.message.GetGcmSenderIdResponse.class,
             com.zimbra.soap.account.message.GetFCMDetailsRequest.class,

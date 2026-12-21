@@ -8,6 +8,8 @@ other APIs. No EULA is configured by default.
 
 Both operations use the `urn:zimbraAccount` namespace and require the
 authenticated account (not a delegated account or administrator impersonation).
+Their JAXB message classes are registered in `JaxbUtil` for SOAP API
+documentation, schema, and WSDL generation.
 
 * `GetEulaDetailsRequest` returns `GetEulaDetailsResponse` with
   `acceptanceRequired="0"` when no EULA is configured or the current version
