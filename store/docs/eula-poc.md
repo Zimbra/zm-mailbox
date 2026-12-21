@@ -11,8 +11,12 @@ authenticated account (not a delegated account or administrator impersonation).
 
 * `GetEulaDetailsRequest` returns `GetEulaDetailsResponse` with
   `acceptanceRequired="0"` when no EULA is configured or the current version
-  was accepted. Otherwise it returns `acceptanceRequired="1"`, a `version`
-  attribute and an `html` element containing the document as text.
+  was accepted. Otherwise it returns `acceptanceRequired="1"`. The current
+  document is included when acceptance is required. An optional
+  `includeCurrent="1"` request attribute also includes the current version and
+  HTML when acceptance is not required, for read-only viewing in Settings/About.
+  This flag does not accept the EULA, change the receipt, or bypass the
+  acceptance requirement.
 * `AcceptEulaDetailsRequest` takes the displayed positive integer `version`.
   The server records the first acceptance time in UTC and returns
   `AcceptEulaDetailsResponse`. A changed or disabled EULA is an error; fetch
@@ -20,6 +24,11 @@ authenticated account (not a delegated account or administrator impersonation).
 
 Clients must safely render the HTML in an appropriately sandboxed or sanitized
 view; the SOAP response does not sanitize it.
+
+Only the current EULA document is stored. Read-only viewing can show the latest
+published text, not an older version that has since been replaced. Viewing the
+document must not call `AcceptEulaDetails`; only an explicit agreement action
+should do so.
 
 ## Publication
 

@@ -24,19 +24,20 @@ import com.zimbra.common.soap.Element;
 import com.zimbra.soap.ZimbraSoapContext;
 
 /**
- * Returns the current EULA only when the authenticated account must accept it.
+ * Returns acceptance status and, when requested, the current EULA document.
  */
 public class GetEulaDetails extends AccountDocumentHandler {
     @Override
     public Element handle(Element request, Map<String, Object> context) throws ServiceException {
         ZimbraSoapContext zsc = getZimbraSoapContext(context);
         checkSelf(zsc);
-        EulaData document = EulaService.current(getAuthenticatedAccount(zsc));
+        EulaService.EulaStatus status = EulaService.status(getAuthenticatedAccount(zsc));
+        boolean includeCurrent = request.getAttributeBool("includeCurrent", false);
         Element response = zsc.createElement(AccountConstants.GET_EULA_DETAILS_RESPONSE);
-        response.addAttribute("acceptanceRequired", document != null);
-        if (document != null) {
-            response.addAttribute("version", document.version);
-            response.addElement("html").setText(document.value);
+        response.addAttribute("acceptanceRequired", status.acceptanceRequired);
+        if (status.shouldIncludeDocument(includeCurrent)) {
+            response.addAttribute("version", status.document.version);
+            response.addElement("html").setText(status.document.value);
         }
         return response;
     }

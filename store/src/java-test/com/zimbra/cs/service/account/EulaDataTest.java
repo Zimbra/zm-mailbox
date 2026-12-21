@@ -53,6 +53,20 @@ public class EulaDataTest {
         assertFalse(EulaData.acceptanceRequired(document, current));
     }
 
+    @Test
+    public void currentDocumentCanBeIncludedForReadOnlyViewing() throws Exception {
+        EulaData document = EulaData.document("{\"version\":2,\"html\":\"terms\"}");
+        EulaService.EulaStatus accepted = new EulaService.EulaStatus(document, false);
+        EulaService.EulaStatus needsAcceptance = new EulaService.EulaStatus(document, true);
+        EulaService.EulaStatus disabled = new EulaService.EulaStatus(null, false);
+
+        assertFalse(accepted.shouldIncludeDocument(false));
+        assertTrue(accepted.shouldIncludeDocument(true));
+        assertTrue(needsAcceptance.shouldIncludeDocument(false));
+        assertTrue(needsAcceptance.shouldIncludeDocument(true));
+        assertFalse(disabled.shouldIncludeDocument(true));
+    }
+
     @Test(expected = JSONException.class)
     public void rejectsFractionalVersion() throws Exception {
         EulaData.document("{\"version\":1.5,\"html\":\"terms\"}");

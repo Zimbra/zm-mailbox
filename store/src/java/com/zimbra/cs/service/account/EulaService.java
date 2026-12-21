@@ -55,14 +55,14 @@ public final class EulaService {
     private EulaService() {
     }
 
-    static EulaData current(Account account) throws ServiceException {
+    static EulaStatus status(Account account) throws ServiceException {
         Provisioning prov = Provisioning.getInstance();
         EulaData document = parseDocument(prov.getConfig().getAttr(DETAILS));
         if (document == null) {
-            return null;
+            return new EulaStatus(null, false);
         }
         EulaData receipt = parseAcceptance(account.getAttr(ACCEPTANCE, false));
-        return EulaData.acceptanceRequired(document, receipt) ? document : null;
+        return new EulaStatus(document, EulaData.acceptanceRequired(document, receipt));
     }
 
     static void accept(Account account, long version) throws ServiceException {
@@ -220,6 +220,20 @@ public final class EulaService {
                     throw ServiceException.FAILURE("EULA cache has not refreshed on server " + server.getName(), null);
                 }
             }
+        }
+    }
+
+    static final class EulaStatus {
+        final EulaData document;
+        final boolean acceptanceRequired;
+
+        EulaStatus(EulaData document, boolean acceptanceRequired) {
+            this.document = document;
+            this.acceptanceRequired = acceptanceRequired;
+        }
+
+        boolean shouldIncludeDocument(boolean includeCurrent) {
+            return document != null && (acceptanceRequired || includeCurrent);
         }
     }
 }
