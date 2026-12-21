@@ -10922,4 +10922,30 @@ TODO: delete them permanently from here
     <desc>Receive Inbox folder only notifications</desc>
   </attr>
 
+<attr id="9901" name="zimbraMockMobileSignInThroughIdPEnabled" type="boolean" cardinality="single" optionalIn="domain" flags="domainAdminModifiable" since="10.1.24">
+    <desc>Dummy attribute</desc>
+</attr>
+
+<attr id="9902" name="zimbraMockIssuerOrDiscoveryURL" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainAdminModifiable" since="10.1.24">
+    <desc>Dummy attribute</desc>
+</attr>
+
+<attr id="9903" name="zimbraMockClientID" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainAdminModifiable" since="10.1.24">
+    <desc>Dummy attribute</desc>
+</attr>
+
+<attr id="9904" name="zimbraMockScopes" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainAdminModifiable" since="10.1.24">
+    <globalConfigValue>openid email offline_access</globalConfigValue>
+    <desc>Dummy attribute</desc>
+</attr>
+
+<attr id="9905" name="zimbraMockAccountMatchingClaim" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainAdminModifiable" since="10.1.24">
+    <globalConfigValue>email</globalConfigValue>
+    <desc>Dummy attribute</desc>
+</attr>
+
+<attr id="9906" name="zimbraMockMinAppVersion" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainAdminModifiable" since="10.1.24">
+    <desc>Dummy attribute</desc>
+</attr>
+
 </attrs>

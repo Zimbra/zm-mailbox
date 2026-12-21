@@ -11836,6 +11836,54 @@ public class ZAttrProvisioning {
     public static final String A_zimbraMobileTombstoneEnabled = "zimbraMobileTombstoneEnabled";
 
     /**
+     * Dummy attribute
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9905)
+    public static final String A_zimbraMockAccountMatchingClaim = "zimbraMockAccountMatchingClaim";
+
+    /**
+     * Dummy attribute
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9903)
+    public static final String A_zimbraMockClientID = "zimbraMockClientID";
+
+    /**
+     * Dummy attribute
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9902)
+    public static final String A_zimbraMockIssuerOrDiscoveryURL = "zimbraMockIssuerOrDiscoveryURL";
+
+    /**
+     * Dummy attribute
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9906)
+    public static final String A_zimbraMockMinAppVersion = "zimbraMockMinAppVersion";
+
+    /**
+     * Dummy attribute
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9901)
+    public static final String A_zimbraMockMobileSignInThroughIdPEnabled = "zimbraMockMobileSignInThroughIdPEnabled";
+
+    /**
+     * Dummy attribute
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9904)
+    public static final String A_zimbraMockScopes = "zimbraMockScopes";
+
+    /**
      * Whether to enable/disable the modern web client option on the login
      * screen. Default value is FALSE, which makes the modern client option
      * available.

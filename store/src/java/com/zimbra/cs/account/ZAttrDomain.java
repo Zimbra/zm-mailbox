@@ -20849,6 +20849,438 @@ public abstract class ZAttrDomain extends NamedEntry {
     }
 
     /**
+     * Dummy attribute
+     *
+     * @return zimbraMockAccountMatchingClaim, or "email" if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9905)
+    public String getMockAccountMatchingClaim() {
+        return getAttr(Provisioning.A_zimbraMockAccountMatchingClaim, "email", true);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockAccountMatchingClaim new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9905)
+    public void setMockAccountMatchingClaim(String zimbraMockAccountMatchingClaim) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockAccountMatchingClaim, zimbraMockAccountMatchingClaim);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockAccountMatchingClaim new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9905)
+    public Map<String,Object> setMockAccountMatchingClaim(String zimbraMockAccountMatchingClaim, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockAccountMatchingClaim, zimbraMockAccountMatchingClaim);
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9905)
+    public void unsetMockAccountMatchingClaim() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockAccountMatchingClaim, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9905)
+    public Map<String,Object> unsetMockAccountMatchingClaim(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockAccountMatchingClaim, "");
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @return zimbraMockClientID, or null if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9903)
+    public String getMockClientID() {
+        return getAttr(Provisioning.A_zimbraMockClientID, null, true);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockClientID new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9903)
+    public void setMockClientID(String zimbraMockClientID) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockClientID, zimbraMockClientID);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockClientID new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9903)
+    public Map<String,Object> setMockClientID(String zimbraMockClientID, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockClientID, zimbraMockClientID);
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9903)
+    public void unsetMockClientID() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockClientID, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9903)
+    public Map<String,Object> unsetMockClientID(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockClientID, "");
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @return zimbraMockIssuerOrDiscoveryURL, or null if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9902)
+    public String getMockIssuerOrDiscoveryURL() {
+        return getAttr(Provisioning.A_zimbraMockIssuerOrDiscoveryURL, null, true);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockIssuerOrDiscoveryURL new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9902)
+    public void setMockIssuerOrDiscoveryURL(String zimbraMockIssuerOrDiscoveryURL) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockIssuerOrDiscoveryURL, zimbraMockIssuerOrDiscoveryURL);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockIssuerOrDiscoveryURL new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9902)
+    public Map<String,Object> setMockIssuerOrDiscoveryURL(String zimbraMockIssuerOrDiscoveryURL, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockIssuerOrDiscoveryURL, zimbraMockIssuerOrDiscoveryURL);
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9902)
+    public void unsetMockIssuerOrDiscoveryURL() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockIssuerOrDiscoveryURL, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9902)
+    public Map<String,Object> unsetMockIssuerOrDiscoveryURL(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockIssuerOrDiscoveryURL, "");
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @return zimbraMockMinAppVersion, or null if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9906)
+    public String getMockMinAppVersion() {
+        return getAttr(Provisioning.A_zimbraMockMinAppVersion, null, true);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockMinAppVersion new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9906)
+    public void setMockMinAppVersion(String zimbraMockMinAppVersion) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockMinAppVersion, zimbraMockMinAppVersion);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockMinAppVersion new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9906)
+    public Map<String,Object> setMockMinAppVersion(String zimbraMockMinAppVersion, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockMinAppVersion, zimbraMockMinAppVersion);
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9906)
+    public void unsetMockMinAppVersion() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockMinAppVersion, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9906)
+    public Map<String,Object> unsetMockMinAppVersion(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockMinAppVersion, "");
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @return zimbraMockMobileSignInThroughIdPEnabled, or false if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9901)
+    public boolean isMockMobileSignInThroughIdPEnabled() {
+        return getBooleanAttr(Provisioning.A_zimbraMockMobileSignInThroughIdPEnabled, false, true);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockMobileSignInThroughIdPEnabled new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9901)
+    public void setMockMobileSignInThroughIdPEnabled(boolean zimbraMockMobileSignInThroughIdPEnabled) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockMobileSignInThroughIdPEnabled, zimbraMockMobileSignInThroughIdPEnabled ? TRUE : FALSE);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockMobileSignInThroughIdPEnabled new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9901)
+    public Map<String,Object> setMockMobileSignInThroughIdPEnabled(boolean zimbraMockMobileSignInThroughIdPEnabled, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockMobileSignInThroughIdPEnabled, zimbraMockMobileSignInThroughIdPEnabled ? TRUE : FALSE);
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9901)
+    public void unsetMockMobileSignInThroughIdPEnabled() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockMobileSignInThroughIdPEnabled, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9901)
+    public Map<String,Object> unsetMockMobileSignInThroughIdPEnabled(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockMobileSignInThroughIdPEnabled, "");
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @return zimbraMockScopes, or "openid email offline_access" if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9904)
+    public String getMockScopes() {
+        return getAttr(Provisioning.A_zimbraMockScopes, "openid email offline_access", true);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockScopes new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9904)
+    public void setMockScopes(String zimbraMockScopes) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockScopes, zimbraMockScopes);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockScopes new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9904)
+    public Map<String,Object> setMockScopes(String zimbraMockScopes, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockScopes, zimbraMockScopes);
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9904)
+    public void unsetMockScopes() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockScopes, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9904)
+    public Map<String,Object> unsetMockScopes(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockScopes, "");
+        return attrs;
+    }
+
+    /**
      * Whether to enable/disable the modern web client option on the login
      * screen. Default value is FALSE, which makes the modern client option
      * available.
