@@ -83,7 +83,6 @@ public class AutoDiscoverServlet extends ZimbraServlet {
     private static final String XSI_NS    = "http://www.w3.org/2001/XMLSchema-instance";
     private static final String XSD_NS    = "http://www.w3.org/2001/XMLSchema";
     public static final String DEVICE_ID = "DeviceId";
-
     public static final String DEVICE_TYPE = "DeviceType";
 
     @Override
