@@ -24460,6 +24460,78 @@ public abstract class ZAttrServer extends NamedEntry {
     }
 
     /**
+     * Use zimbraHttpProxyURL for outbound mobile push notifications.
+     *
+     * @return zimbraMobileAppPushHttpProxyEnabled, or false if unset
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4194)
+    public boolean isMobileAppPushHttpProxyEnabled() {
+        return getBooleanAttr(Provisioning.A_zimbraMobileAppPushHttpProxyEnabled, false, true);
+    }
+
+    /**
+     * Use zimbraHttpProxyURL for outbound mobile push notifications.
+     *
+     * @param zimbraMobileAppPushHttpProxyEnabled new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4194)
+    public void setMobileAppPushHttpProxyEnabled(boolean zimbraMobileAppPushHttpProxyEnabled) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMobileAppPushHttpProxyEnabled, zimbraMobileAppPushHttpProxyEnabled ? TRUE : FALSE);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Use zimbraHttpProxyURL for outbound mobile push notifications.
+     *
+     * @param zimbraMobileAppPushHttpProxyEnabled new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4194)
+    public Map<String,Object> setMobileAppPushHttpProxyEnabled(boolean zimbraMobileAppPushHttpProxyEnabled, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMobileAppPushHttpProxyEnabled, zimbraMobileAppPushHttpProxyEnabled ? TRUE : FALSE);
+        return attrs;
+    }
+
+    /**
+     * Use zimbraHttpProxyURL for outbound mobile push notifications.
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4194)
+    public void unsetMobileAppPushHttpProxyEnabled() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMobileAppPushHttpProxyEnabled, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Use zimbraHttpProxyURL for outbound mobile push notifications.
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4194)
+    public Map<String,Object> unsetMobileAppPushHttpProxyEnabled(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMobileAppPushHttpProxyEnabled, "");
+        return attrs;
+    }
+
+    /**
      * Maximum total size of a mail message that can be synced to device
      * without truncation. 0 means no limit
      *

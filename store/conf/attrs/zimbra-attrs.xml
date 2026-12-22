@@ -2069,7 +2069,7 @@ TODO - add support for multi-line values in globalConfigValue and defaultCOSValu
   <desc>per RFC 3834 no out of office notifications are sent if recipients address is not directly specified in the To/CC headers - for this check, we check to see if To/CC contained accounts address, aliases, canonical address.  But when external accounts are forwarded to Zimbra, and you want notifications sent to messages that contain their external address in To/Cc, add those address, then you can specify those external addresses here.</desc>
 </attr>
 
-<attr id="388" name="zimbraHttpProxyURL" type="astring" max="512" cardinality="multi" optionalIn="globalConfig,server" flags="serverInherited">
+<attr id="388" name="zimbraHttpProxyURL" type="astring" max="512" cardinality="multi" optionalIn="globalConfig,server" flags="serverInherited" callback="MobilePushHttpProxy">
   <desc>external socks proxy URL to connect to when making outgoing connections (eg.Zimlet proxy, RSS/ATOM feeds, etc)</desc>
 </attr>
 
@@ -10921,5 +10921,11 @@ TODO: delete them permanently from here
     <defaultCOSValue>FALSE</defaultCOSValue>
     <desc>Receive Inbox folder only notifications</desc>
   </attr>
+
+<attr id="4194" name="zimbraMobileAppPushHttpProxyEnabled" type="boolean" cardinality="single"
+      optionalIn="globalConfig,server" flags="serverInherited" since="10.1.23" callback="MobilePushHttpProxy">
+    <globalConfigValue>FALSE</globalConfigValue>
+    <desc>Use zimbraHttpProxyURL for outbound mobile push notifications.</desc>
+</attr>
 
 </attrs>

@@ -45,8 +45,9 @@ public class HttpProxyUtil {
 
             // need to initializae all the statics
             if (sProxyUrl == null || !sProxyUrl.equals(url)) {
+                URI proxyUri = new URI(url);
                 sProxyUrl = url;
-                sProxyUri = new URI(url);
+                sProxyUri = proxyUri;
                 sProxyAuthScope = null;
                 sProxyCreds = null;
                 String userInfo = sProxyUri.getUserInfo();
@@ -59,7 +60,7 @@ public class HttpProxyUtil {
                 }
             }
             if (ZimbraLog.misc.isDebugEnabled()) {
-                ZimbraLog.misc.debug("setting proxy: "+url);
+                ZimbraLog.misc.debug("configuring outbound HTTP proxy");
             }
 
             HttpHost proxy = new HttpHost(sProxyUri.getHost(), sProxyUri.getPort());
@@ -73,9 +74,9 @@ public class HttpProxyUtil {
                 clientBuilder.setDefaultCredentialsProvider(cred);
             }
         } catch (ServiceException e) {
-            ZimbraLog.misc.warn("Unable to configureProxy: "+e.getMessage(), e);
+            ZimbraLog.misc.warn("Unable to configure proxy: unable to read proxy configuration ", e);
         } catch (URISyntaxException e) {
-            ZimbraLog.misc.warn("Unable to configureProxy: "+e.getMessage(), e);
+            ZimbraLog.misc.warn("Unable to configure proxy: invalid proxy URL ", e);
         }
     }
 }

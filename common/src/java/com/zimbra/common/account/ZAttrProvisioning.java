@@ -11081,6 +11081,14 @@ public class ZAttrProvisioning {
     public static final String A_zimbraMobileAppFCMServerDetails = "zimbraMobileAppFCMServerDetails";
 
     /**
+     * Use zimbraHttpProxyURL for outbound mobile push notifications.
+     *
+     * @since ZCS 10.1.23
+     */
+    @ZAttr(id=4194)
+    public static final String A_zimbraMobileAppPushHttpProxyEnabled = "zimbraMobileAppPushHttpProxyEnabled";
+
+    /**
      * whether mobile sync should zip the skipped item and attach it to the
      * notification mail
      *
