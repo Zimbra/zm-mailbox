@@ -22,6 +22,7 @@ import com.zimbra.common.soap.Element;
 import com.zimbra.cs.account.Account;
 import com.zimbra.cs.account.AuthToken;
 import com.zimbra.cs.account.AuthToken.Usage;
+import com.zimbra.cs.account.Entry;
 import com.zimbra.soap.ZimbraSoapContext;
 
 import java.util.Map;
@@ -59,4 +60,11 @@ public interface OAuthProvider {
      */
     void handleLogout(Element request)
             throws ServiceException;
+
+    /**
+     * Revoke affected refresh sessions when two-factor authentication becomes required.
+     * The entry is either the modified account or COS.
+     */
+    default void revokeForTwoFactorRequirement(Entry entry) throws ServiceException {
+    }
 }

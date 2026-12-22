@@ -41,7 +41,8 @@ public class CallbackContext {
         PREV_AUTH_MECH,
         NEW_AUTH_MECH,
         ROPC_AUTH_MECH_TRANSITION,
-        AUTH_MECH_CHANGE_TIMESTAMP;
+        AUTH_MECH_CHANGE_TIMESTAMP,
+        PREVIOUS_TWO_FACTOR_REQUIRED;
     };
 
     // whether the entry is being created
