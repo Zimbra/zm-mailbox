@@ -25,8 +25,12 @@ import javax.xml.transform.TransformerFactory;
 import org.junit.Assert;
 import org.junit.Before;
 import org.junit.Test;
-
+import org.mockito.Mockito;
 import com.zimbra.common.util.Constants;
+import com.zimbra.cs.account.auth.AuthContext;
+import java.util.HashMap;
+import java.util.Map;
+import javax.servlet.http.HttpServletRequest;
 
 
 /**
@@ -34,6 +38,11 @@ import com.zimbra.common.util.Constants;
  *
  */
 public class AutoDiscoverServletTest {
+
+    private static final String NS_MOBILE =
+            "http://schemas.microsoft.com/exchange/autodiscover/mobilesync/responseschema/2006";
+    private static final String NS_OUTLOOK =
+            "http://schemas.microsoft.com/exchange/autodiscover/outlook/responseschema/2006a";
 
     /**
      * @throws java.lang.Exception
@@ -71,5 +80,43 @@ public class AutoDiscoverServletTest {
         TransformerFactory factory = AutoDiscoverServlet.makeTransformerFactory();
         Assert.assertEquals("", factory.getAttribute(XMLConstants.ACCESS_EXTERNAL_DTD));
         Assert.assertEquals("", factory.getAttribute(XMLConstants.ACCESS_EXTERNAL_STYLESHEET));
+    }
+
+    private HttpServletRequest mockRequest(String method, String deviceId, String deviceType) {
+        HttpServletRequest req = Mockito.mock(HttpServletRequest.class);
+        Mockito.when(req.getMethod()).thenReturn(method);
+        Mockito.when(req.getParameter(AutoDiscoverServlet.DEVICE_ID)).thenReturn(deviceId);
+        Mockito.when(req.getParameter(AutoDiscoverServlet.DEVICE_TYPE)).thenReturn(deviceType);
+        return req;
+    }
+
+    @Test
+    public void testEasAuthContext() {
+        Map<String, Object> ctx = new HashMap<String, Object>();
+        AutoDiscoverServlet.addEasAuthContext(ctx, mockRequest("POST", "dev123", "Android"), NS_MOBILE);
+
+        Assert.assertEquals(AuthContext.SubProtocol.eas, ctx.get(AuthContext.AC_SUB_PROTOCOL));
+        Assert.assertEquals("POST", ctx.get(AuthContext.AC_AUTH_REQUEST));
+        Assert.assertEquals("dev123", ctx.get(AuthContext.AC_DEVICE_ID));
+        Assert.assertEquals("Android", ctx.get(AuthContext.AC_DEVICE_TYPE));
+    }
+
+    @Test
+    public void testEasAuthContextWithoutDeviceParams() {
+        // typical autodiscover call: no DeviceId/DeviceType in the URL
+        Map<String, Object> ctx = new HashMap<String, Object>();
+        AutoDiscoverServlet.addEasAuthContext(ctx, mockRequest("POST", null, null), NS_MOBILE);
+
+        Assert.assertEquals(AuthContext.SubProtocol.eas, ctx.get(AuthContext.AC_SUB_PROTOCOL));
+        Assert.assertNull(ctx.get(AuthContext.AC_DEVICE_ID));
+        Assert.assertNull(ctx.get(AuthContext.AC_DEVICE_TYPE));
+    }
+
+    @Test
+    public void testEwsAuthContextUnchanged() {
+        Map<String, Object> ctx = new HashMap<String, Object>();
+        AutoDiscoverServlet.addEasAuthContext(ctx, mockRequest("POST", "dev123", "Android"), NS_OUTLOOK);
+
+        Assert.assertTrue(ctx.isEmpty());   // EWS gets none of the new entries
     }
 }
