@@ -11880,6 +11880,14 @@ public class ZAttrProvisioning {
      *
      * @since ZCS 10.1.24
      */
+    @ZAttr(id=9907)
+    public static final String A_zimbraMockRedirectAddress = "zimbraMockRedirectAddress";
+
+    /**
+     * Dummy attribute
+     *
+     * @since ZCS 10.1.24
+     */
     @ZAttr(id=9904)
     public static final String A_zimbraMockScopes = "zimbraMockScopes";
 

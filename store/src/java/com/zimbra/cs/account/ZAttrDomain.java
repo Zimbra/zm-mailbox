@@ -21211,6 +21211,78 @@ public abstract class ZAttrDomain extends NamedEntry {
     /**
      * Dummy attribute
      *
+     * @return zimbraMockRedirectAddress, or null if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9907)
+    public String getMockRedirectAddress() {
+        return getAttr(Provisioning.A_zimbraMockRedirectAddress, null, true);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockRedirectAddress new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9907)
+    public void setMockRedirectAddress(String zimbraMockRedirectAddress) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockRedirectAddress, zimbraMockRedirectAddress);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param zimbraMockRedirectAddress new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9907)
+    public Map<String,Object> setMockRedirectAddress(String zimbraMockRedirectAddress, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockRedirectAddress, zimbraMockRedirectAddress);
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9907)
+    public void unsetMockRedirectAddress() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockRedirectAddress, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Dummy attribute
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=9907)
+    public Map<String,Object> unsetMockRedirectAddress(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMockRedirectAddress, "");
+        return attrs;
+    }
+
+    /**
+     * Dummy attribute
+     *
      * @return zimbraMockScopes, or "openid email offline_access" if unset
      *
      * @since ZCS 10.1.24

@@ -10948,4 +10948,8 @@ TODO: delete them permanently from here
     <desc>Dummy attribute</desc>
 </attr>
 
+<attr id="9907" name="zimbraMockRedirectAddress" type="string" cardinality="single" optionalIn="domain" flags="domainAdminModifiable" since="10.1.24">
+    <desc>Dummy attribute</desc>
+</attr>
+
 </attrs>
