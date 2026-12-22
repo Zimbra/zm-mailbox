@@ -64,7 +64,7 @@ public class OAuthUtilTest {
     }
 
     @Test
-    public void testIsOAuthRequestedViaAuthTypeHeaderReturnsTrue() {
+    public void testIsOAuthRequestedViaCamelCaseAuthTypeHeaderReturnsTrue() {
         Mockito.when(mockHttpRequest.getHeader("authType"))
                 .thenReturn(OAuthConstants.AUTH_TYPE_ZM_OAUTH2);
         boolean result = OAuthUtil.isOAuthRequested(null, context);
