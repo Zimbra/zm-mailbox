@@ -10917,9 +10917,19 @@ TODO: delete them permanently from here
     <desc>Global Zimbra deployment version</desc>
 </attr>
 
-  <attr id="4191" name="zimbraPrefInboxOnlyMobileNotifications" type="boolean" cardinality="single" optionalIn="account,cos" flags="accountInherited,domainAdminModifiable" since="10.1.23">
+<attr id="4191" name="zimbraPrefInboxOnlyMobileNotifications" type="boolean" cardinality="single" optionalIn="account,cos" flags="accountInherited,domainAdminModifiable" since="10.1.23">
     <defaultCOSValue>FALSE</defaultCOSValue>
     <desc>Receive Inbox folder only notifications</desc>
-  </attr>
+</attr>
+
+<attr id="4192" name="zimbraPrefMobileNotificationMode" type="enum" value="ALL,INBOX_ONLY,CUSTOM"
+      cardinality="single" optionalIn="account" flags="domainAdminModifiable" since="10.1.25">
+    <desc>Mobile notification mode for the user</desc>
+</attr>
+
+<attr id="4193" name="zimbraPrefNotificationFolders" type="string" cardinality="single" optionalIn="account"
+      flags="domainAdminModifiable" since="10.1.25">
+    <desc>Comma-separated list of folder IDs used for custom mobile notifications</desc>
+</attr>
 
 </attrs>
