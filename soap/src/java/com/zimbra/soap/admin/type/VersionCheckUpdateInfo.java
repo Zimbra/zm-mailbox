@@ -91,6 +91,13 @@ public class VersionCheckUpdateInfo {
     @XmlAttribute(name=AdminConstants.A_PLATFORM /* platform */, required=false)
     private String platform;
 
+    /**
+     * @zm-api-field-tag releaseNotesURL
+     * @zm-api-field-description releaseNotesURL
+     */
+    @XmlAttribute(name=AdminConstants.A_RELEASE_NOTES_URL /* releaseNotesURL */, required=false)
+    private String releaseNotesURL;
+
     public VersionCheckUpdateInfo() {
     }
 
@@ -103,6 +110,7 @@ public class VersionCheckUpdateInfo {
     public void setVersion(String version) { this.version = version; }
     public void setBuildType(String buildType) { this.buildType = buildType; }
     public void setPlatform(String platform) { this.platform = platform; }
+    public void setReleaseNotesURL(String releaseNotesURL) { this.releaseNotesURL = releaseNotesURL; }
     public String getType() { return type; }
     public Boolean getCritical() { return ZmBoolean.toBool(critical); }
     public String getUpdateURL() { return updateURL; }
@@ -112,6 +120,7 @@ public class VersionCheckUpdateInfo {
     public String getVersion() { return version; }
     public String getBuildType() { return buildType; }
     public String getPlatform() { return platform; }
+    public String getReleaseNotesURL() { return releaseNotesURL; }
 
     public MoreObjects.ToStringHelper addToStringInfo(MoreObjects.ToStringHelper helper) {
         return helper
@@ -123,7 +132,8 @@ public class VersionCheckUpdateInfo {
             .add("release", release)
             .add("version", version)
             .add("buildType", buildType)
-            .add("platform", platform);
+            .add("platform", platform)
+            .add("releaseNotesURL", releaseNotesURL);
     }
 
     @Override
