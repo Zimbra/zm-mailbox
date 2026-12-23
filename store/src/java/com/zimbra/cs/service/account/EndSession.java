@@ -67,6 +67,9 @@ public class EndSession extends AccountDocumentHandler {
         Account account;
 
         if (OAuthUtil.isOAuthRequested(request, context)) {
+            if (!isOAuthTransportSecure(context)) {
+                throw ServiceException.INVALID_REQUEST("HTTPS is required for OAuth token requests", null);
+            }
             Account acct = getRequestedAccount(request);
 
             if (acct != null) {

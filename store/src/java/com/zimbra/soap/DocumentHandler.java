@@ -34,10 +34,12 @@ import org.dom4j.QName;
 import com.google.common.annotations.VisibleForTesting;
 import com.zimbra.common.account.Key;
 import com.zimbra.common.account.Key.AccountBy;
+import com.zimbra.common.localconfig.LC;
 import com.zimbra.common.service.ServiceException;
 import com.zimbra.common.soap.Element;
 import com.zimbra.common.soap.SoapFaultException;
 import com.zimbra.common.util.Pair;
+import com.zimbra.common.util.RemoteIP;
 import com.zimbra.common.util.Version;
 import com.zimbra.common.util.ZimbraLog;
 import com.zimbra.cs.account.AccessManager;
@@ -54,6 +56,7 @@ import com.zimbra.cs.session.AdminSession;
 import com.zimbra.cs.session.Session;
 import com.zimbra.cs.session.SessionCache;
 import com.zimbra.cs.session.SoapSession;
+import com.zimbra.cs.servlet.ZimbraServlet;
 import com.zimbra.cs.util.Zimbra;
 import com.zimbra.soap.ZimbraSoapContext.SessionInfo;
 
@@ -814,5 +817,45 @@ public abstract class DocumentHandler {
         } else {
             return true;
         }
+    }
+
+    /**
+     * Checks the transport used for native OAuth refresh and logout requests.
+     * HTTPS is accepted directly. Plain HTTP is accepted only from a configured
+     * trusted proxy that does not report that the original request used HTTP.
+     */
+    protected boolean isOAuthTransportSecure(Map<String, Object> context) {
+        if (!LC.oauth_refresh_require_tls.booleanValue()) {
+            return true;
+        }
+        HttpServletRequest request = (HttpServletRequest) context.get(SoapServlet.SERVLET_REQUEST);
+        if (request == null) {
+            return true;
+        }
+        String scheme = request.getScheme();
+        if ("https".equalsIgnoreCase(scheme)) {
+            return true;
+        }
+
+        boolean trustedProxy = getOAuthTrustedIPs().isIpTrusted(request.getRemoteAddr());
+        String forwardedProtocol = trustedProxy
+                ? request.getHeader(RemoteIP.X_ORIGINATING_PROTOCOL_HEADER) : null;
+        return isOAuthTransportSecure(scheme, trustedProxy, forwardedProtocol);
+    }
+
+    @VisibleForTesting
+    protected RemoteIP.TrustedIPs getOAuthTrustedIPs() {
+        return ZimbraServlet.getTrustedIPs();
+    }
+
+    @VisibleForTesting
+    static boolean isOAuthTransportSecure(String scheme, boolean trustedProxy, String forwardedProtocol) {
+        if ("https".equalsIgnoreCase(scheme)) {
+            return true;
+        }
+        if (!trustedProxy) {
+            return false;
+        }
+        return forwardedProtocol == null || "https".equalsIgnoreCase(forwardedProtocol.trim());
     }
 }

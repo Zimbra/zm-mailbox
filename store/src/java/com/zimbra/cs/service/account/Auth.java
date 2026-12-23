@@ -122,6 +122,12 @@ public class Auth extends AccountDocumentHandler {
         }
 
         boolean isOAuth = OAuthUtil.isOAuthRequested(request, context);
+        Element refreshTokenEl = request.getOptionalElement("refreshToken");
+        boolean isOAuthRefresh = refreshTokenEl != null && isOAuth;
+        if (isOAuthRefresh && !isOAuthTransportSecure(context)) {
+            throw ServiceException.INVALID_REQUEST("HTTPS is required for OAuth token requests", null);
+        }
+
         if (isOAuth) {
             Server server = Provisioning.getInstance().getServer(acct);
             Server localServer = Provisioning.getInstance().getLocalServer();
@@ -133,8 +139,7 @@ public class Auth extends AccountDocumentHandler {
             }
         }
 
-        Element refreshTokenEl = request.getOptionalElement("refreshToken");
-        if (refreshTokenEl != null && isOAuth) {
+        if (isOAuthRefresh) {
             OAuthProvider provider = OAuthRegistry.getProvider();
             if (provider != null) {
                 return provider.handleRefresh(zsc, request);
