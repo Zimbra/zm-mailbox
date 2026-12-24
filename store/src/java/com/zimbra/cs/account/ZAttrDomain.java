@@ -21877,6 +21877,366 @@ public abstract class ZAttrDomain extends NamedEntry {
     }
 
     /**
+     * OIDC identity provider client ID.
+     *
+     * @return zimbraOidcIdpClientId, or null if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4194)
+    public String getOidcIdpClientId() {
+        return getAttr(Provisioning.A_zimbraOidcIdpClientId, null, true);
+    }
+
+    /**
+     * OIDC identity provider client ID.
+     *
+     * @param zimbraOidcIdpClientId new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4194)
+    public void setOidcIdpClientId(String zimbraOidcIdpClientId) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpClientId, zimbraOidcIdpClientId);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * OIDC identity provider client ID.
+     *
+     * @param zimbraOidcIdpClientId new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4194)
+    public Map<String,Object> setOidcIdpClientId(String zimbraOidcIdpClientId, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpClientId, zimbraOidcIdpClientId);
+        return attrs;
+    }
+
+    /**
+     * OIDC identity provider client ID.
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4194)
+    public void unsetOidcIdpClientId() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpClientId, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * OIDC identity provider client ID.
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4194)
+    public Map<String,Object> unsetOidcIdpClientId(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpClientId, "");
+        return attrs;
+    }
+
+    /**
+     * OIDC identity provider issuer host.
+     *
+     * @return zimbraOidcIdpIssuerHost, or null if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4193)
+    public String getOidcIdpIssuerHost() {
+        return getAttr(Provisioning.A_zimbraOidcIdpIssuerHost, null, true);
+    }
+
+    /**
+     * OIDC identity provider issuer host.
+     *
+     * @param zimbraOidcIdpIssuerHost new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4193)
+    public void setOidcIdpIssuerHost(String zimbraOidcIdpIssuerHost) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpIssuerHost, zimbraOidcIdpIssuerHost);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * OIDC identity provider issuer host.
+     *
+     * @param zimbraOidcIdpIssuerHost new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4193)
+    public Map<String,Object> setOidcIdpIssuerHost(String zimbraOidcIdpIssuerHost, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpIssuerHost, zimbraOidcIdpIssuerHost);
+        return attrs;
+    }
+
+    /**
+     * OIDC identity provider issuer host.
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4193)
+    public void unsetOidcIdpIssuerHost() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpIssuerHost, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * OIDC identity provider issuer host.
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4193)
+    public Map<String,Object> unsetOidcIdpIssuerHost(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpIssuerHost, "");
+        return attrs;
+    }
+
+    /**
+     * OIDC identity provider name, for example okta or keycloak.
+     *
+     * @return zimbraOidcIdpProviderName, or null if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4195)
+    public String getOidcIdpProviderName() {
+        return getAttr(Provisioning.A_zimbraOidcIdpProviderName, null, true);
+    }
+
+    /**
+     * OIDC identity provider name, for example okta or keycloak.
+     *
+     * @param zimbraOidcIdpProviderName new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4195)
+    public void setOidcIdpProviderName(String zimbraOidcIdpProviderName) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpProviderName, zimbraOidcIdpProviderName);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * OIDC identity provider name, for example okta or keycloak.
+     *
+     * @param zimbraOidcIdpProviderName new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4195)
+    public Map<String,Object> setOidcIdpProviderName(String zimbraOidcIdpProviderName, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpProviderName, zimbraOidcIdpProviderName);
+        return attrs;
+    }
+
+    /**
+     * OIDC identity provider name, for example okta or keycloak.
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4195)
+    public void unsetOidcIdpProviderName() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpProviderName, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * OIDC identity provider name, for example okta or keycloak.
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4195)
+    public Map<String,Object> unsetOidcIdpProviderName(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpProviderName, "");
+        return attrs;
+    }
+
+    /**
+     * Space-separated OIDC scope values, for example openid offline_access.
+     *
+     * @return zimbraOidcIdpScopes, or null if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4196)
+    public String getOidcIdpScopes() {
+        return getAttr(Provisioning.A_zimbraOidcIdpScopes, null, true);
+    }
+
+    /**
+     * Space-separated OIDC scope values, for example openid offline_access.
+     *
+     * @param zimbraOidcIdpScopes new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4196)
+    public void setOidcIdpScopes(String zimbraOidcIdpScopes) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpScopes, zimbraOidcIdpScopes);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Space-separated OIDC scope values, for example openid offline_access.
+     *
+     * @param zimbraOidcIdpScopes new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4196)
+    public Map<String,Object> setOidcIdpScopes(String zimbraOidcIdpScopes, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpScopes, zimbraOidcIdpScopes);
+        return attrs;
+    }
+
+    /**
+     * Space-separated OIDC scope values, for example openid offline_access.
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4196)
+    public void unsetOidcIdpScopes() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpScopes, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Space-separated OIDC scope values, for example openid offline_access.
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4196)
+    public Map<String,Object> unsetOidcIdpScopes(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpScopes, "");
+        return attrs;
+    }
+
+    /**
+     * Enables OIDC identity provider sign-in.
+     *
+     * @return zimbraOidcIdpSigninEnabled, or false if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public boolean isOidcIdpSigninEnabled() {
+        return getBooleanAttr(Provisioning.A_zimbraOidcIdpSigninEnabled, false, true);
+    }
+
+    /**
+     * Enables OIDC identity provider sign-in.
+     *
+     * @param zimbraOidcIdpSigninEnabled new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public void setOidcIdpSigninEnabled(boolean zimbraOidcIdpSigninEnabled) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpSigninEnabled, zimbraOidcIdpSigninEnabled ? TRUE : FALSE);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Enables OIDC identity provider sign-in.
+     *
+     * @param zimbraOidcIdpSigninEnabled new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public Map<String,Object> setOidcIdpSigninEnabled(boolean zimbraOidcIdpSigninEnabled, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpSigninEnabled, zimbraOidcIdpSigninEnabled ? TRUE : FALSE);
+        return attrs;
+    }
+
+    /**
+     * Enables OIDC identity provider sign-in.
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public void unsetOidcIdpSigninEnabled() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpSigninEnabled, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Enables OIDC identity provider sign-in.
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public Map<String,Object> unsetOidcIdpSigninEnabled(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraOidcIdpSigninEnabled, "");
+        return attrs;
+    }
+
+    /**
      * allowed OpenID Provider Endpoint URLs for authentication
      *
      * @return zimbraOpenidConsumerAllowedOPEndpointURL, or empty array if unset

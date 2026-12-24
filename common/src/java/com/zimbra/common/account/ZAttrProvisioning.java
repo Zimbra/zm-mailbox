@@ -13491,6 +13491,46 @@ public class ZAttrProvisioning {
     public static final String A_zimbraOfflineNetworkRealtimeLicense = "zimbraOfflineNetworkRealtimeLicense";
 
     /**
+     * OIDC identity provider client ID.
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4194)
+    public static final String A_zimbraOidcIdpClientId = "zimbraOidcIdpClientId";
+
+    /**
+     * OIDC identity provider issuer host.
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4193)
+    public static final String A_zimbraOidcIdpIssuerHost = "zimbraOidcIdpIssuerHost";
+
+    /**
+     * OIDC identity provider name, for example okta or keycloak.
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4195)
+    public static final String A_zimbraOidcIdpProviderName = "zimbraOidcIdpProviderName";
+
+    /**
+     * Space-separated OIDC scope values, for example openid offline_access.
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4196)
+    public static final String A_zimbraOidcIdpScopes = "zimbraOidcIdpScopes";
+
+    /**
+     * Enables OIDC identity provider sign-in.
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public static final String A_zimbraOidcIdpSigninEnabled = "zimbraOidcIdpSigninEnabled";
+
+    /**
      * temporary RFC822 email address of this recipient for accepting mail
      * during account rename
      *

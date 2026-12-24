@@ -10922,4 +10922,25 @@ TODO: delete them permanently from here
     <desc>Receive Inbox folder only notifications</desc>
   </attr>
 
+  <attr id="4192" name="zimbraOidcIdpSigninEnabled" type="boolean" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainInfo,domainAdminModifiable" since="10.1.24">
+    <globalConfigValue>FALSE</globalConfigValue>
+    <desc>Enables OIDC identity provider sign-in.</desc>
+  </attr>
+
+  <attr id="4193" name="zimbraOidcIdpIssuerHost" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainInfo,domainAdminModifiable" since="10.1.24">
+    <desc>OIDC identity provider issuer host.</desc>
+  </attr>
+
+  <attr id="4194" name="zimbraOidcIdpClientId" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited" since="10.1.24">
+    <desc>OIDC identity provider client ID.</desc>
+  </attr>
+
+  <attr id="4195" name="zimbraOidcIdpProviderName" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainInfo,domainAdminModifiable" since="10.1.24">
+    <desc>OIDC identity provider name, for example okta or keycloak.</desc>
+  </attr>
+
+  <attr id="4196" name="zimbraOidcIdpScopes" type="string" cardinality="single" optionalIn="globalConfig,domain" flags="domainInherited,domainInfo,domainAdminModifiable" since="10.1.24">
+    <desc>Space-separated OIDC scope values, for example openid offline_access.</desc>
+  </attr>
+
 </attrs>
