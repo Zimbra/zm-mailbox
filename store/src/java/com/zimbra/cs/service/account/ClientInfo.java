@@ -51,6 +51,8 @@ public class ClientInfo extends AccountDocumentHandler {
             serverVersion = String.format("%s.%s.%s", BuildInfo.MAJORVERSION, BuildInfo.MINORVERSION,
                     BuildInfo.MICROVERSION);
         }
+        ToXML.encodeAttr(parent, Provisioning.A_zimbraOAuthPersistentSessionEnabled,
+                String.valueOf(Provisioning.getInstance().getConfig().isOAuthPersistentSessionEnabled()));
         parent.addAttribute(AccountConstants.E_VERSION, serverVersion, Element.Disposition.CONTENT);
         ToXML.encodeAttr(parent, Provisioning.A_zimbraNativeMobileAppMinVersionSupported,
                 Provisioning.getInstance().getConfig().getNativeMobileAppMinVersionSupported());
