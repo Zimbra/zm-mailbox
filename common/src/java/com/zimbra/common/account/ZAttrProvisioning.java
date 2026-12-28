@@ -10865,6 +10865,14 @@ public class ZAttrProvisioning {
     public static final String A_zimbraMemcachedClientTimeoutMillis = "zimbraMemcachedClientTimeoutMillis";
 
     /**
+     * Enables use of Memcached for Multi-Factor Authentication (MFA).
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public static final String A_zimbraMemcachedForMFAEnabled = "zimbraMemcachedForMFAEnabled";
+
+    /**
      * Maximum number of JavaMail MimeMessage objects in the message cache.
      */
     @ZAttr(id=297)

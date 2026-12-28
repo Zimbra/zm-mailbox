@@ -36972,6 +36972,78 @@ public abstract class ZAttrConfig extends Entry {
     }
 
     /**
+     * Enables use of Memcached for Multi-Factor Authentication (MFA).
+     *
+     * @return zimbraMemcachedForMFAEnabled, or false if unset
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public boolean isMemcachedForMFAEnabled() {
+        return getBooleanAttr(Provisioning.A_zimbraMemcachedForMFAEnabled, false, true);
+    }
+
+    /**
+     * Enables use of Memcached for Multi-Factor Authentication (MFA).
+     *
+     * @param zimbraMemcachedForMFAEnabled new value
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public void setMemcachedForMFAEnabled(boolean zimbraMemcachedForMFAEnabled) throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMemcachedForMFAEnabled, zimbraMemcachedForMFAEnabled ? TRUE : FALSE);
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Enables use of Memcached for Multi-Factor Authentication (MFA).
+     *
+     * @param zimbraMemcachedForMFAEnabled new value
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public Map<String,Object> setMemcachedForMFAEnabled(boolean zimbraMemcachedForMFAEnabled, Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMemcachedForMFAEnabled, zimbraMemcachedForMFAEnabled ? TRUE : FALSE);
+        return attrs;
+    }
+
+    /**
+     * Enables use of Memcached for Multi-Factor Authentication (MFA).
+     *
+     * @throws com.zimbra.common.service.ServiceException if error during update
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public void unsetMemcachedForMFAEnabled() throws com.zimbra.common.service.ServiceException {
+        HashMap<String,Object> attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMemcachedForMFAEnabled, "");
+        getProvisioning().modifyAttrs(this, attrs);
+    }
+
+    /**
+     * Enables use of Memcached for Multi-Factor Authentication (MFA).
+     *
+     * @param attrs existing map to populate, or null to create a new map
+     * @return populated map to pass into Provisioning.modifyAttrs
+     *
+     * @since ZCS 10.1.24
+     */
+    @ZAttr(id=4192)
+    public Map<String,Object> unsetMemcachedForMFAEnabled(Map<String,Object> attrs) {
+        if (attrs == null) attrs = new HashMap<String,Object>();
+        attrs.put(Provisioning.A_zimbraMemcachedForMFAEnabled, "");
+        return attrs;
+    }
+
+    /**
      * Maximum number of JavaMail MimeMessage objects in the message cache.
      *
      * @return zimbraMessageCacheSize, or 2000 if unset
