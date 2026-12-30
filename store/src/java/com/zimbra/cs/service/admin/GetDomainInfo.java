@@ -67,7 +67,8 @@ public class GetDomainInfo extends AdminDocumentHandler {
             ZAttrProvisioning.A_zimbraDomainLoginPagePath,
             ZAttrProvisioning.A_zimbraDomainLoginPageFallbackPath,
             ZAttrProvisioning.A_zimbraModernWebClientDisabled,
-            ZAttrProvisioning.A_zimbraClassicWebClientDisabled);
+            ZAttrProvisioning.A_zimbraClassicWebClientDisabled,
+            ZAttrProvisioning.A_zimbraMemcachedForMFAEnabled);
 
     @Override
     public Element handle(Element request, Map<String, Object> context) throws ServiceException {
